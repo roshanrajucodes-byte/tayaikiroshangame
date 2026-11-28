@@ -6,9 +6,11 @@ extends Node2D
 @onready var fishing_area = get_tree().current_scene.find_child("FishingArea", true, false)
 @onready var finalglep = get_tree().current_scene.find_child("Glep", true, false)
 @onready var garry = get_tree().current_scene.find_child("Garry", true, false)
-
+@onready var taya = get_tree().current_scene.find_child("Taya", true, false)
 func _process(delta: float) -> void:
-	if GameState.area2unlock and not GameState.talked_to_gary:
+	if not GameState.talked_to_taya and GameState.talked_to_gary_final:
+		target = taya
+	elif GameState.area2unlock and not GameState.talked_to_gary:
 		target = garry
 	elif not GameState.area2unlock and GameState.taiyaki_caught>=10:
 		target = finalglep

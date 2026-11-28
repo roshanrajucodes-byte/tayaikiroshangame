@@ -20,6 +20,8 @@ if not GameState.talked_to_taya:
 	Taya: Just contine past the bridge you should meet some peaple
 	Taya: YAWNS VERY AGRESSIVELY
 	Taya: Im going to bed 
+	Taya: The game dev is stopping here for the 1 update
+	Taya: Ty for playing
 	$> GameState.talked_to_taya = true
 
 else:
