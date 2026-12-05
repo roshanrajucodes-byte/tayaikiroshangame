@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://cs3knol0cfjud"]
+
+[ext_resource type="Script" uid="uid://buietxonb53fy" path="res://main.gd" id="1_2uve7"]
+[ext_resource type="Texture2D" uid="uid://dw4wy8uqitup4" path="res://addons/New Piskel (2)/l0_cat7.png" id="1_q71bq"]
+[ext_resource type="Script" uid="uid://u0v27one4b50" path="res://minigameplayer.gd" id="2_yjd46"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lfkbx"]
+size = Vector2(53, 118)
+
+[node name="Node" type="Node" unique_id=1767274808]
+script = ExtResource("1_2uve7")
+
+[node name="Background" type="Sprite2D" parent="." unique_id=1383087900]
+
+[node name="Player" type="CharacterBody2D" parent="." unique_id=739632205]
+position = Vector2(606, 579)
+script = ExtResource("2_yjd46")
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="Player" unique_id=1205975636]
+scale = Vector2(4, 4)
+texture = ExtResource("1_q71bq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=1881809030]
+position = Vector2(-12.5, 10)
+shape = SubResource("RectangleShape2D_lfkbx")
+
+[node name="Timer" type="Timer" parent="." unique_id=1534548622]
+autostart = true
+
+[node name="Score" type="Label" parent="." unique_id=1429056516]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -40.0
+offset_bottom = 23.0
+grow_horizontal = 0
+text = "Taiyaki Cooked:  0"
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

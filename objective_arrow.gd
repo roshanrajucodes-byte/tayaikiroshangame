@@ -22,7 +22,6 @@ func _process(delta: float) -> void:
 		return
 	
 	visible = true
-	
 
 	global_position = player.global_position + Vector2(0, -15)
 	
