@@ -121,3 +121,15 @@ offset_right = -0.11200714
 offset_bottom = -0.19200134
 theme_override_font_sizes/font_size = 35
 text = "Test"
+metadata/_edit_use_anchors_ = true
+
+[node name="Label" type="Label" parent="." unique_id=1190844289]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = 142.20001
+offset_top = 0.5999999
+offset_right = 230.0
+offset_bottom = 40.199997
+grow_horizontal = 0
+text = "Test"

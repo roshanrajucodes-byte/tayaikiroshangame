@@ -2,6 +2,7 @@ extends CharacterBody2D
 
 @onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
 @onready var ray_cast2d: RayCast2D = $RayCast2D
+@onready var label: Label = $Label
 
 
 var lastDirection: Vector2 = Vector2.DOWN
@@ -34,3 +35,5 @@ func _physics_process(delta: float) -> void:
 			animated_sprite_2d.play("idle_up")
 		elif lastDirection.y > 0:
 			animated_sprite_2d.play("idle_down")
+func update_score():
+	label.text = "Taiyaki Cooked:  "+ str(GameState.cooked_taiyaki)

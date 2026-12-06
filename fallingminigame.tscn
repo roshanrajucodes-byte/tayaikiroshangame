@@ -1,29 +1,75 @@
 [gd_scene format=3 uid="uid://cs3knol0cfjud"]
 
 [ext_resource type="Script" uid="uid://buietxonb53fy" path="res://main.gd" id="1_2uve7"]
-[ext_resource type="Texture2D" uid="uid://dw4wy8uqitup4" path="res://addons/New Piskel (2)/l0_cat7.png" id="1_q71bq"]
+[ext_resource type="Texture2D" uid="uid://cmbqdsp5rbi3d" path="res://New Piskel (15).png" id="2_xqse8"]
 [ext_resource type="Script" uid="uid://u0v27one4b50" path="res://minigameplayer.gd" id="2_yjd46"]
+[ext_resource type="Texture2D" uid="uid://y5o6spslbtiv" path="res://New Piskel (1)/l0_sprite_1.png" id="4_vhulg"]
+[ext_resource type="Texture2D" uid="uid://btc8adfwy70vc" path="res://New Piskel (1)/l0_sprite_2.png" id="5_4320w"]
+[ext_resource type="Texture2D" uid="uid://dwd7get31q8mb" path="res://New Piskel (1)/l0_sprite_3.png" id="6_jamaj"]
+[ext_resource type="Script" uid="uid://6uop5ykwi6xg" path="res://canvas_layer.gd" id="7_4320w"]
+[ext_resource type="Texture2D" uid="uid://dvg5ybr4rcfxj" path="res://New Piskel (7).png" id="8_jamaj"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lfkbx"]
 size = Vector2(53, 118)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_lfkbx"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_vhulg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_4320w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_jamaj")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
 
 [node name="Node" type="Node" unique_id=1767274808]
 script = ExtResource("1_2uve7")
 
 [node name="Background" type="Sprite2D" parent="." unique_id=1383087900]
+position = Vector2(558.5, 340)
+scale = Vector2(16.51389, 16.849998)
+texture = ExtResource("2_xqse8")
 
 [node name="Player" type="CharacterBody2D" parent="." unique_id=739632205]
 position = Vector2(606, 579)
 script = ExtResource("2_yjd46")
 metadata/_edit_group_ = true
 
-[node name="Sprite2D" type="Sprite2D" parent="Player" unique_id=1205975636]
-scale = Vector2(4, 4)
-texture = ExtResource("1_q71bq")
-
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=1881809030]
 position = Vector2(-12.5, 10)
 shape = SubResource("RectangleShape2D_lfkbx")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Player" unique_id=1761650509]
+position = Vector2(-16.25, -20.250002)
+scale = Vector2(2.015625, 5.546875)
+sprite_frames = SubResource("SpriteFrames_lfkbx")
+frame_progress = 0.455042
+
+[node name="CanvasLayer" type="CanvasLayer" parent="Player" unique_id=1120409874]
+script = ExtResource("7_4320w")
+
+[node name="Sprite2D" type="Sprite2D" parent="Player/CanvasLayer" unique_id=1374064512]
+position = Vector2(30.250004, 28.250002)
+scale = Vector2(2.421875, 2.4843752)
+texture = ExtResource("8_jamaj")
+
+[node name="Label" type="Label" parent="Player/CanvasLayer" unique_id=2046514024]
+anchors_preset = -1
+anchor_right = 0.106000006
+anchor_bottom = 0.079
+offset_left = 51.0
+offset_right = -0.11200714
+offset_bottom = -0.19200134
+theme_override_font_sizes/font_size = 35
+text = "Test"
+metadata/_edit_use_anchors_ = true
 
 [node name="Timer" type="Timer" parent="." unique_id=1534548622]
 autostart = true
