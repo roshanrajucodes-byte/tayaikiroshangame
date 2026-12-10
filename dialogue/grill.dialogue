@@ -1,5 +1,5 @@
 ~ start
-if not GameState.talked_grill_garry:
+if not GameState.grilled_taiyaki_garry:
 	Grill: go talk to glep to grill
 
 else:

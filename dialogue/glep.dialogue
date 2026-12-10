@@ -16,7 +16,7 @@ elif not GameState.grilled_taiyaki_garry:
 		Glep: wow head up onto the beach and grill and come back
 		Glep: the grill will explain what to do
 		Glep: he talks btw
-		$> GameState.talked_grill_garry = true
+		$> GameState.grilled_taiyaki_garry = true
 	else:
 		Glep: Go catch your taiyaki boy
 	
@@ -27,7 +27,7 @@ elif not GameState.area2unlock and GameState.grilled_taiyaki_garry:
 			Glep: wow congrats 
 			Glep: Well I better tell u who you are
 			Glep: Your owner left you here in the alternate demension
-			Glep: Your name is taiyaki
+			Glep: Your name is taiyaki 
 			Glep: Your journey starts here head inland you should meet "garry"
 			Glep: He is a dwarf
 			Glep: I hope your journey goes well
@@ -49,6 +49,6 @@ elif not GameState.area2unlock and GameState.grilled_taiyaki_garry:
 			Glep: visit sometime will ya?
 			$> GameState.area2unlock = true
 		else:
-			Glep: Go fish then!!! [wait=1] What are you waiting for?
+			Glep: Go get cook then!!! [wait=1] What are you waiting for?
 
 => END

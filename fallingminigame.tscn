@@ -33,6 +33,11 @@ animations = [{
 [node name="Node" type="Node" unique_id=1767274808]
 script = ExtResource("1_2uve7")
 
+[node name="NewPiskel(15)" type="Sprite2D" parent="." unique_id=171652452]
+position = Vector2(579.5, 334.5)
+scale = Vector2(16.097223, 16.575)
+texture = ExtResource("2_xqse8")
+
 [node name="Background" type="Sprite2D" parent="." unique_id=1383087900]
 visible = false
 position = Vector2(558.5, 340)
