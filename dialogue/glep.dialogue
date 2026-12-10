@@ -11,10 +11,19 @@ if not GameState.talked_to_glep:
 	- Im confuesed where am I?
 		Glep: Dont worry[wait=1] I was to [wait=1] You will figure it out [wait=2] Just come back when you have gotten 10 taiyaki 
 	$> GameState.talked_to_glep = true 
-elif not GameState.area2unlock:
-	Glep: Hi you got that taiyaki
+elif not GameState.grilled_taiyaki_garry:
+	if GameState.taiyaki_caught >=10:
+		Glep: wow head up onto the beach and grill and come back
+		Glep: the grill will explain what to do
+		Glep: he talks btw
+		$> GameState.grilled_taiyaki_garry = true
+	else:
+		Glep: Go catch your taiyaki boy
+	
+elif not GameState.area2unlock and GameState.grilled_taiyaki_garry:
+	Glep: Hi you got that cooked taiyaki
 	- yes
-		if GameState.taiyaki_caught>=10:
+		if GameState.cooked_taiyaki>=10:
 			Glep: wow congrats 
 			Glep: Well I better tell u who you are
 			Glep: Your owner left you here in the alternate demension
@@ -26,10 +35,10 @@ elif not GameState.area2unlock:
 			$> GameState.area2unlock = true
 		else:
 			Glep: Glep is very upset u lied
-			Glep: go fish and get the remaining taiyaki
+			Glep: go cook your remaining taiyaki
 	- no
-		if GameState.taiyaki_caught>=10:
-			Glep: But u caught 10 taiyaki why did u lie to me?
+		if GameState.cooked_taiyaki>=10:
+			Glep: But u cooked 10 taiyaki why did u lie to me?
 			Glep: well congrats 
 			Glep: Well I better tell u who you are
 			Glep: Your owner left you here in the alternate demension

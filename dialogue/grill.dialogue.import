@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://bbb4caxhqa4qt"
+path="res://.godot/imported/grill.dialogue-ef09a0f27e824a1214cb08552f7c73ff.tres"
+
+[deps]
+
+source_file="res://dialogue/grill.dialogue"
+dest_files=["res://.godot/imported/grill.dialogue-ef09a0f27e824a1214cb08552f7c73ff.tres"]
+
+[params]
+
+defaults=true

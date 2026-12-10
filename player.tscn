@@ -12,6 +12,8 @@
 [ext_resource type="Texture2D" uid="uid://dk54iusmf8l34" path="res://addons/New Piskel (2)/l0_cat9.png" id="10_q13i1"]
 [ext_resource type="Script" uid="uid://6uop5ykwi6xg" path="res://canvas_layer.gd" id="11_ivps1"]
 [ext_resource type="Texture2D" uid="uid://dvg5ybr4rcfxj" path="res://New Piskel (7).png" id="11_nvl01"]
+[ext_resource type="Script" uid="uid://b7pmtcek4sa88" path="res://canvas_layer_2.gd" id="13_bwjto"]
+[ext_resource type="Texture2D" uid="uid://bj4wfoq0xvk60" path="res://New Piskel/l0_sprite_1.png" id="13_urp6f"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_aui74"]
 
@@ -123,13 +125,20 @@ theme_override_font_sizes/font_size = 35
 text = "Test"
 metadata/_edit_use_anchors_ = true
 
-[node name="Label" type="Label" parent="." unique_id=1190844289]
+[node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=179669250]
+script = ExtResource("13_bwjto")
+
+[node name="Label" type="Label" parent="CanvasLayer2" unique_id=1190844289]
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
-offset_left = 142.20001
-offset_top = 0.5999999
-offset_right = 230.0
-offset_bottom = 40.199997
+offset_left = -33.0
+offset_bottom = 23.0
 grow_horizontal = 0
+theme_override_font_sizes/font_size = 30
 text = "Test"
+
+[node name="L0Sprite1" type="Sprite2D" parent="CanvasLayer2" unique_id=1752168566]
+position = Vector2(802, 17)
+scale = Vector2(2.625, 2.34375)
+texture = ExtResource("13_urp6f")

@@ -8,6 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://dwd7get31q8mb" path="res://New Piskel (1)/l0_sprite_3.png" id="6_jamaj"]
 [ext_resource type="Script" uid="uid://6uop5ykwi6xg" path="res://canvas_layer.gd" id="7_4320w"]
 [ext_resource type="Texture2D" uid="uid://dvg5ybr4rcfxj" path="res://New Piskel (7).png" id="8_jamaj"]
+[ext_resource type="Texture2D" uid="uid://bj4wfoq0xvk60" path="res://New Piskel/l0_sprite_1.png" id="9_jamaj"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lfkbx"]
 size = Vector2(53, 118)
@@ -75,12 +76,21 @@ metadata/_edit_use_anchors_ = true
 autostart = true
 
 [node name="Score" type="Label" parent="." unique_id=1429056516]
-anchors_preset = 1
-anchor_left = 1.0
+anchors_preset = -1
+anchor_left = 0.88000005
 anchor_right = 1.0
-offset_left = -40.0
-offset_bottom = 23.0
+anchor_bottom = 0.037
+offset_left = -13.760071
+offset_top = 1.0
+offset_right = 1.0
+offset_bottom = 19.024
 grow_horizontal = 0
+theme_override_font_sizes/font_size = 25
 text = "Taiyaki Cooked:  0"
+
+[node name="L0Sprite1" type="Sprite2D" parent="." unique_id=429151139]
+position = Vector2(891.99994, 20)
+scale = Vector2(2.28125, 2.34375)
+texture = ExtResource("9_jamaj")
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
