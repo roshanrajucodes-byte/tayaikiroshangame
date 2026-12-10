@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://7mp3ud1iirsm" path="res://icon.svg" id="1_wcdim"]
 [ext_resource type="Script" uid="uid://c5r4sscnpbnck" path="res://flappy_bird.gd" id="1_yfc4f"]
 [ext_resource type="PackedScene" uid="uid://cnyw3bilrdij0" path="res://catflap.tscn" id="3_fq6ke"]
+[ext_resource type="PackedScene" uid="uid://b1i220xxv77ht" path="res://ground.tscn" id="4_fq6ke"]
 
 [node name="flappy bird" type="Node" unique_id=1113841436]
 script = ExtResource("1_yfc4f")
@@ -15,3 +16,5 @@ texture = ExtResource("1_wcdim")
 
 [node name="catflap" parent="." unique_id=1783327210 instance=ExtResource("3_fq6ke")]
 position = Vector2(-1, 0)
+
+[node name="Ground" parent="." unique_id=1978018265 instance=ExtResource("4_fq6ke")]

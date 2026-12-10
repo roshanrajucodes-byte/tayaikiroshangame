@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bd0a3o0ympgva"]
+
+[node name="Pipe" type="Area2D" unique_id=1541656230]
+
+[node name="Lower" type="Sprite2D" parent="." unique_id=1178534533]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1128573066]
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=867846125]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1870380066]
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="." unique_id=1778203532]
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="." unique_id=344804529]
