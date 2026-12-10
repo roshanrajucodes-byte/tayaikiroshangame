@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cnyw3bilrdij0"]
+
+[ext_resource type="Script" uid="uid://c1716w5j2jub6" path="res://catflap.gd" id="1_b0l6u"]
+[ext_resource type="Texture2D" uid="uid://bj4wfoq0xvk60" path="res://New Piskel/l0_sprite_1.png" id="2_3l2dc"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1jqld"]
+radius = 15.033297
+
+[node name="catflap" type="CharacterBody2D" unique_id=1783327210]
+script = ExtResource("1_b0l6u")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=908367467]
+position = Vector2(1, -2)
+scale = Vector2(-1, 1)
+texture = ExtResource("2_3l2dc")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=564084412]
+position = Vector2(2, -1)
+shape = SubResource("CircleShape2D_1jqld")
