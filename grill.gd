@@ -15,4 +15,4 @@ func _on_body_entered(body: Node2D) -> void:
 		
 		if arrow:
 			arrow.hide_arrow()
-			#if u see this why are u looking here
+			#if u see this why are u looking here bleh

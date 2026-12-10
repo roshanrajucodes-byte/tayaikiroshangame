@@ -5,7 +5,7 @@ if not GameState.talked_grill_garry:
 else:
 	Grill: Would you like to grill your taiyaki?
 	-Yes?
-	if GameState.taiyaki_caught < 0:
+	if GameState.taiyaki_caught > 0:
 		if not GameState.first_time_cooked:
 			Grill: Press left and right arrow keys to  move
 			Grill: move the flame to the falling taiyaki
