@@ -9,7 +9,7 @@ else:
 		if not GameState.first_time_cooked:
 			Grill: Press left and right arrow keys to  move
 			Grill: move the flame to the falling taiyaki
-			$> get_tree().change_scene_to_file("res://fallingminigame.tscn")
+			
 		$> get_tree().change_scene_to_file("res://fallingminigame.tscn")
 	else:
 		Grill: No taiyaki to cook

@@ -34,6 +34,7 @@ animations = [{
 script = ExtResource("1_2uve7")
 
 [node name="Background" type="Sprite2D" parent="." unique_id=1383087900]
+visible = false
 position = Vector2(558.5, 340)
 scale = Vector2(16.51389, 16.849998)
 texture = ExtResource("2_xqse8")
