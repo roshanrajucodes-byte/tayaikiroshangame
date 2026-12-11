@@ -1,5 +1,7 @@
 extends Node
 
+@export var pipe_scene : PackedScene
+
 var game_running : bool
 var game_over
 var scroll
@@ -12,6 +14,8 @@ const PIPE_DELAY : int = 100
 const PIPE_RANGE: int = 200
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	screensize = get_window().size
+	ground_height = $Ground.get_node("Sprite2d").texture.get_height()
 	new_game()
 
 func new_game():
@@ -36,3 +40,7 @@ func start_game():
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	pass
+
+
+func _on_pipe_timer_timeout() -> void:
+	pass # Replace with function body.
