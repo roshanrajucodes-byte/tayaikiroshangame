@@ -1,24 +1,25 @@
 [gd_scene format=3 uid="uid://csgcf5at1j34g"]
 
-[ext_resource type="Texture2D" uid="uid://7mp3ud1iirsm" path="res://icon.svg" id="1_wcdim"]
 [ext_resource type="Script" uid="uid://c5r4sscnpbnck" path="res://flappy_bird.gd" id="1_yfc4f"]
 [ext_resource type="PackedScene" uid="uid://cnyw3bilrdij0" path="res://catflap.tscn" id="3_fq6ke"]
+[ext_resource type="Texture2D" uid="uid://c7f4h40hyluvt" path="res://New Piskel/bg.png" id="3_x0x0m"]
 [ext_resource type="PackedScene" uid="uid://b1i220xxv77ht" path="res://ground.tscn" id="4_fq6ke"]
 [ext_resource type="PackedScene" uid="uid://bd0a3o0ympgva" path="res://pipe.tscn" id="5_x0x0m"]
 
 [node name="flappy bird" type="Node" unique_id=1113841436]
 script = ExtResource("1_yfc4f")
+pipe_scene = ExtResource("5_x0x0m")
 
 [node name="background" type="Sprite2D" parent="." unique_id=524424576]
-modulate = Color(0.5764706, 0.12941177, 0.29411766, 1)
-position = Vector2(577.5, 381)
-scale = Vector2(10.0234375, 6.953125)
-texture = ExtResource("1_wcdim")
+position = Vector2(574, 327)
+scale = Vector2(8, 8)
+texture = ExtResource("3_x0x0m")
 
 [node name="catflap" parent="." unique_id=1783327210 instance=ExtResource("3_fq6ke")]
-position = Vector2(-1, 0)
+position = Vector2(-1, -2)
 
 [node name="Ground" parent="." unique_id=1978018265 instance=ExtResource("4_fq6ke")]
+position = Vector2(7, 60)
 
 [node name="Pipe" parent="." unique_id=1541656230 instance=ExtResource("5_x0x0m")]
 

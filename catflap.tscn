@@ -4,16 +4,16 @@
 [ext_resource type="Texture2D" uid="uid://bj4wfoq0xvk60" path="res://New Piskel/l0_sprite_1.png" id="2_3l2dc"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_1jqld"]
-radius = 15.033297
+radius = 20.0
 
 [node name="catflap" type="CharacterBody2D" unique_id=1783327210]
 script = ExtResource("1_b0l6u")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=908367467]
 position = Vector2(1, -2)
-scale = Vector2(-1, 1)
+scale = Vector2(-3, 3)
 texture = ExtResource("2_3l2dc")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=564084412]
-position = Vector2(2, -1)
+position = Vector2(1, 1)
 shape = SubResource("CircleShape2D_1jqld")

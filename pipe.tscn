@@ -1,33 +1,34 @@
 [gd_scene format=3 uid="uid://bd0a3o0ympgva"]
 
 [ext_resource type="Script" uid="uid://ima1t8llhkl0" path="res://pipe.gd" id="1_78010"]
-[ext_resource type="Texture2D" uid="uid://7mp3ud1iirsm" path="res://icon.svg" id="2_arayy"]
+[ext_resource type="Texture2D" uid="uid://70gcrq6763qa" path="res://New Piskel/New Piskel (15).png" id="2_78010"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_v7dag"]
-size = Vector2(33, 130)
+size = Vector2(105, 194)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8osw3"]
-size = Vector2(38, 129)
+size = Vector2(92, 193)
 
 [node name="Pipe" type="Area2D" unique_id=1541656230]
 script = ExtResource("1_78010")
 
-[node name="Lower" type="Sprite2D" parent="." unique_id=1178534533]
-position = Vector2(6, 56)
-scale = Vector2(0.28125, 1)
-texture = ExtResource("2_arayy")
+[node name="Lower" type="Sprite2D" parent="." unique_id=476295846]
+position = Vector2(3, -64)
+scale = Vector2(6, 6)
+texture = ExtResource("2_78010")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1128573066]
-position = Vector2(4.5, 55)
+position = Vector2(2.5, -63)
 shape = SubResource("RectangleShape2D_v7dag")
 
 [node name="Upper" type="Sprite2D" parent="." unique_id=1870380066]
-position = Vector2(7, 267)
-scale = Vector2(0.28125, 1)
-texture = ExtResource("2_arayy")
+position = Vector2(2.0000076, 261)
+rotation = 3.1415927
+scale = Vector2(6, 6)
+texture = ExtResource("2_78010")
 
 [node name="CollisionShape2D3" type="CollisionShape2D" parent="." unique_id=1778203532]
-position = Vector2(7, 266.5)
+position = Vector2(-1.9999924, 260.5)
 shape = SubResource("RectangleShape2D_8osw3")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
