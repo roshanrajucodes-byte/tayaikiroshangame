@@ -29,6 +29,12 @@ else:
 	Taya: Go away
 	Taya:  5 more min 
 	Taya: Snore
+	Game: would you like to enter the dream dimension
+	- Yes
+		Game:  teleporting
+		$> get_tree().change_scene_to_file("res://flappy_bird.tscn")
+	- No
+		 => END
 
 
 

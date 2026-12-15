@@ -9,7 +9,7 @@ var falling: bool = false
 const START_POS = Vector2(100, 400)
 
 
-
+#bleh
 func _ready():
 	reset()
 
