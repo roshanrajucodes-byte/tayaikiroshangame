@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://c46gnwec4ivmh"]
+
+[ext_resource type="PackedScene" uid="uid://bqejijp3ttvsv" path="res://bridge_tile_map_layer.tscn" id="1_25uw4"]
+[ext_resource type="Script" uid="uid://cv6bsap4novpv" path="res://2d brridgeplayer.gd" id="2_tynux"]
+[ext_resource type="Texture2D" uid="uid://cv5ogxyo4qlyo" path="res://addons/New Piskel (2)/l0_cat1.png" id="2_xy2vu"]
+[ext_resource type="Texture2D" uid="uid://brlmi3eoxed1y" path="res://addons/New Piskel (2)/l0_cat2.png" id="3_tynux"]
+[ext_resource type="Texture2D" uid="uid://doh4fecdqqicq" path="res://addons/New Piskel (2)/l0_cat3.png" id="4_25uw4"]
+[ext_resource type="Script" uid="uid://c0qba1sa6ybt" path="res://killbox.gd" id="6_25uw4"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0n2te"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_xy2vu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_tynux")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_25uw4")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6xinw"]
+size = Vector2(30, 19)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0n2te"]
+size = Vector2(1828, 180)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qeo2h"]
+
+[node name="Node2D" type="Node2D" unique_id=703251127]
+
+[node name="TileMapLayer" parent="." unique_id=267547422 instance=ExtResource("1_25uw4")]
+scale = Vector2(2, 2)
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=391954748 groups=["player"]]
+position = Vector2(146, 78)
+scale = Vector2(1.2, 1.2)
+script = ExtResource("2_tynux")
+metadata/_edit_group_ = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CharacterBody2D" unique_id=1174244449]
+scale = Vector2(1.2, 1.2)
+sprite_frames = SubResource("SpriteFrames_0n2te")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=1309547759]
+position = Vector2(1, 3.5)
+scale = Vector2(1.2, 1.2)
+shape = SubResource("RectangleShape2D_6xinw")
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=1452375893]
+
+[node name="Killbox" type="Area2D" parent="." unique_id=1186477435 groups=["player"]]
+script = ExtResource("6_25uw4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Killbox" unique_id=1040782605]
+position = Vector2(946, 249)
+shape = SubResource("RectangleShape2D_0n2te")
+
+[node name="Area2D2" type="Area2D" parent="." unique_id=222996390]
+position = Vector2(144, 44)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D2" unique_id=1900137537]
+position = Vector2(-1, 0)
+shape = SubResource("RectangleShape2D_qeo2h")
+debug_color = Color(0.40737665, 0.5880003, 0.43664402, 0.41960785)
+
+[connection signal="body_entered" from="Killbox" to="Killbox" method="_on_body_entered"]
