@@ -20,11 +20,6 @@ if not GameState.talked_to_taya:
 	Taya: Just contine past the bridge you should meet some peaple
 	Taya: YAWNS VERY AGRESSIVELY
 	Taya: Im going to bed 
-	Taya: The game dev is stopping here for the 1 update
-	Taya: Ty for playing
-	$> GameState.talked_to_taya = true
-
-else:
 	Taya: Snore
 	Taya: Go away
 	Taya:  5 more min 
@@ -32,8 +27,7 @@ else:
 	Game: would you like to enter the dream dimension
 	- Yes
 		Game:  teleporting
-		$> get_tree().change_scene_to_file("res://flappy_bird.tscn")
-	- No
+		$> get_tree().change_scene_to_file("res://dream_tile_map_layer.tscn")
 		 => END
 
 
