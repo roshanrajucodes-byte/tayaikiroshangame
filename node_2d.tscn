@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://d3axioe6tjn1a"]
+
+[node name="Node2D" type="Node2D" unique_id=1423129660]
+
+[node name="Label" type="Label" parent="." unique_id=798384331]
+offset_right = 1135.0
+offset_bottom = 637.0
+theme_override_font_sizes/font_size = 40
+text = "Dear Player thank you for playing.
+ I know this ending is half baked and incomplete 
+but currently the 
+project has fully
+ burned me out and I want to do something new
+Thank You for playing I do plan on finish this in the future
+this i would say is roughly half of the first chapter
+I will be back "
