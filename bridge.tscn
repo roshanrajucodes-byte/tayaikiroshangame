@@ -32,6 +32,9 @@ size = Vector2(1828, 180)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qeo2h"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_25uw4"]
+size = Vector2(290, 56)
+
 [node name="Node2D" type="Node2D" unique_id=703251127]
 
 [node name="TileMapLayer" parent="." unique_id=267547422 instance=ExtResource("1_25uw4")]
@@ -68,5 +71,13 @@ position = Vector2(144, 44)
 position = Vector2(-1, 0)
 shape = SubResource("RectangleShape2D_qeo2h")
 debug_color = Color(0.40737665, 0.5880003, 0.43664402, 0.41960785)
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1277159919]
+position = Vector2(2059, 113)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1775931175]
+position = Vector2(33, 18)
+shape = SubResource("RectangleShape2D_25uw4")
+debug_color = Color(0.18867874, 0.619659, 0.48637056, 0.41960785)
 
 [connection signal="body_entered" from="Killbox" to="Killbox" method="_on_body_entered"]
