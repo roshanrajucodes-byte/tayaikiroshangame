@@ -12,7 +12,7 @@
 [ext_resource type="Script" uid="uid://dr5sh0oty6i0i" path="res://animated_sprite_2d.gd" id="9_jx812"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_20uwq"]
-size = Vector2(204, 283)
+size = Vector2(333, 500)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_20uwq"]
 animations = [{
@@ -62,12 +62,13 @@ animations = [{
 [node name="TileMapLayer" parent="." unique_id=1059463470 instance=ExtResource("1_tdnxj")]
 
 [node name="tumor" type="Area2D" parent="." unique_id=408438278]
+position = Vector2(1, 0)
 script = ExtResource("2_20uwq")
 dialogue_resource = ExtResource("3_ei5o0")
 dialogue_start = ""
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="tumor" unique_id=1729945489]
-position = Vector2(-825, -74.5)
+position = Vector2(-760.5, -67)
 shape = SubResource("RectangleShape2D_20uwq")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1824617945]
