@@ -1,0 +1,14 @@
+extends AnimatedSprite2D
+
+func _ready() -> void:
+	print("SPRITE LOADED")
+	print("Flappy complete: ", GameState.flappy_bird_complete)
+	print("Available animations: ", sprite_frames.get_animation_names())
+
+	if GameState.flappy_bird_complete:
+		animation = "3 tower"
+	else:
+		animation = "default"
+
+	play()
+	print("Current animation: ", animation)

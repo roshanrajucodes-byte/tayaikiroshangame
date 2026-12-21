@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://brlmi3eoxed1y" path="res://addons/New Piskel (2)/l0_cat2.png" id="3_tynux"]
 [ext_resource type="Texture2D" uid="uid://doh4fecdqqicq" path="res://addons/New Piskel (2)/l0_cat3.png" id="4_25uw4"]
 [ext_resource type="Script" uid="uid://c0qba1sa6ybt" path="res://killbox.gd" id="6_25uw4"]
+[ext_resource type="Script" uid="uid://dxetxl2lsgtbd" path="res://connectriontodreamfinal.gd" id="7_0n2te"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_0n2te"]
 animations = [{
@@ -74,6 +75,7 @@ debug_color = Color(0.40737665, 0.5880003, 0.43664402, 0.41960785)
 
 [node name="Area2D" type="Area2D" parent="." unique_id=1277159919]
 position = Vector2(2059, 113)
+script = ExtResource("7_0n2te")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1775931175]
 position = Vector2(33, 18)
@@ -81,3 +83,4 @@ shape = SubResource("RectangleShape2D_25uw4")
 debug_color = Color(0.18867874, 0.619659, 0.48637056, 0.41960785)
 
 [connection signal="body_entered" from="Killbox" to="Killbox" method="_on_body_entered"]
+[connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]

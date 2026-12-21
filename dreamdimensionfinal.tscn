@@ -1,0 +1,83 @@
+[gd_scene format=3 uid="uid://b56gnvwf1itst"]
+
+[ext_resource type="PackedScene" uid="uid://b0bxqtr47tcoe" path="res://dreamdimesnon2.tscn" id="1_tdnxj"]
+[ext_resource type="Script" uid="uid://c13f6bp24yrbu" path="res://tumor.gd" id="2_20uwq"]
+[ext_resource type="PackedScene" uid="uid://dum48xhebe5xu" path="res://player.tscn" id="2_gvggg"]
+[ext_resource type="Resource" uid="uid://cqcwkjjk5m54y" path="res://dialogue/Dreamdimension.dialogue" id="3_ei5o0"]
+[ext_resource type="Texture2D" uid="uid://cllutisvl7xhb" path="res://aseprite/brain4.png" id="5_7hndl"]
+[ext_resource type="Texture2D" uid="uid://imjruafyjhfq" path="res://aseprite/brain3.png" id="6_jx812"]
+[ext_resource type="Texture2D" uid="uid://dmkdt642qnp4k" path="res://aseprite/brain2.png" id="7_q1vcu"]
+[ext_resource type="Texture2D" uid="uid://b4ylha51cyoab" path="res://aseprite/brain.png" id="8_5b5xj"]
+[ext_resource type="Texture2D" uid="uid://c405lgi0ejrdq" path="res://aseprite/brain5.png" id="9_6nmae"]
+[ext_resource type="Script" uid="uid://dr5sh0oty6i0i" path="res://animated_sprite_2d.gd" id="9_jx812"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_20uwq"]
+size = Vector2(204, 283)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_20uwq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_7hndl")
+}],
+"loop": 1,
+"name": &"1 tower",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_jx812")
+}],
+"loop": 1,
+"name": &"2 tower",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_q1vcu")
+}],
+"loop": 1,
+"name": &"3 tower",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_5b5xj")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_6nmae")
+}],
+"loop": 1,
+"name": &"none",
+"speed": 5.0
+}]
+
+[node name="Node2D" type="Node2D" unique_id=2084198133]
+
+[node name="TileMapLayer" parent="." unique_id=1059463470 instance=ExtResource("1_tdnxj")]
+
+[node name="tumor" type="Area2D" parent="." unique_id=408438278]
+script = ExtResource("2_20uwq")
+dialogue_resource = ExtResource("3_ei5o0")
+dialogue_start = ""
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="tumor" unique_id=1729945489]
+position = Vector2(-825, -74.5)
+shape = SubResource("RectangleShape2D_20uwq")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1824617945]
+position = Vector2(-855, -76)
+scale = Vector2(3.3833337, 3.475)
+sprite_frames = SubResource("SpriteFrames_20uwq")
+animation = &"3 tower"
+script = ExtResource("9_jx812")
+
+[node name="player" parent="." unique_id=1104246028 groups=["player"] instance=ExtResource("2_gvggg")]
+scale = Vector2(0.5, 0.5)
+
+[connection signal="body_entered" from="tumor" to="tumor" method="_on_body_entered"]

@@ -13,3 +13,5 @@ var talked_grill_garry
 var grilled_taiyaki_garry
 var first_time_cooked
 var talked_to_taya
+var flappy_bird_complete = false
+var start_flappy_bird_complete

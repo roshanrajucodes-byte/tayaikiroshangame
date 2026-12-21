@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cawlylfdt2dlh"]
+
+[node name="Node2D" type="Node2D" unique_id=1346594920]
+
+[node name="Label" type="Label" parent="." unique_id=45010868]
+offset_right = 1349.0
+offset_bottom = 444.0
+theme_override_font_sizes/font_size = 30
+text = "YOU INSUFFERABLE HUMAN BEING YOU SIT
+ THERE PLAYING THIS GAME WHEN MILLIONS SUFFER
+ AND WHEN ONE IN A GAME WAS OFFERED TO BE FREE OF IT YOU CHOOSE NO?
+IF YOU WERE TRYING TO SEE ALL THE ENDINGS VERY WELL 
+BUT I HOPE IF YOU CHOSE THIS AS YOUR FIRST OPTION ROT IN HELL ;)
+
+THANKY YOU FOR PLAYING YOU HORRIBLE HUMAN BEING
+"

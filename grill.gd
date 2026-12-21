@@ -8,11 +8,11 @@ func _ready() -> void:
 	print("2. Dialogue resource assigned: ", dialogue_resource)
 
 func _on_body_entered(body: Node2D) -> void:
-	print("3. Something entered: ", body.name, " | Groups: ", body.get_groups())
-	DialogueManager.show_dialogue_balloon(dialogue_resource, dialogue_start)
+	
 	if body.name == "player":
 		player_in_range = true
-		
+		print("3. Something entered: ", body.name, " | Groups: ", body.get_groups())
+		DialogueManager.show_dialogue_balloon(dialogue_resource, dialogue_start)
 		if arrow:
 			arrow.hide_arrow()
 			#if u see this why are u looking here bleh

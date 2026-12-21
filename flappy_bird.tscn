@@ -26,4 +26,9 @@ position = Vector2(7, 60)
 [node name="PipeTimer" type="Timer" parent="." unique_id=276226426]
 wait_time = 1.5
 
+[node name="ScoreLabel" type="Label" parent="." unique_id=1359941855]
+offset_right = 1.0
+offset_bottom = 23.0
+theme_override_font_sizes/font_size = 40
+
 [connection signal="timeout" from="PipeTimer" to="." method="_on_pipe_timer_timeout"]

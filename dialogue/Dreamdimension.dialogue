@@ -1,0 +1,16 @@
+~ start
+if  not  GameState.start_flappy_bird_complete:
+	Tumor: YOU WILL NEVER DEFEAT ME YOU LITTLE CAT
+	Tumor:  WHAT DO YOU THINK YOU CAN DO
+
+	Tumor:  But to be fair ill give you the opertiunity to let her free from here
+	Tumor:  Finish my Four challenges and Taya is yours
+	Tumor:  Do you accept
+	- Yes
+		 Very well the first challenge is getting 15 in my highly suphisticated and extreamily hard flappy game
+		Good luck 
+		$> GameState.start_flappy_bird_complete = true
+		$> get_tree().change_scene_to_file("res://flappy_bird.tscn")
+	- No
+		$> get_tree().change_scene_to_file("res://hell ending.tscn")
+=> END

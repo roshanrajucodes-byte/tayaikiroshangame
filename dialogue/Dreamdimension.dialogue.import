@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://cqcwkjjk5m54y"
+path="res://.godot/imported/Dreamdimension.dialogue-f988f7c517235adf453c36b21cbd1476.tres"
+
+[deps]
+
+source_file="res://dialogue/Dreamdimension.dialogue"
+dest_files=["res://.godot/imported/Dreamdimension.dialogue-f988f7c517235adf453c36b21cbd1476.tres"]
+
+[params]
+
+defaults=true

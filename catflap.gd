@@ -4,12 +4,12 @@ extends CharacterBody2D
 const GRAVITY: int = 800
 const MAX_VEL: int = 600
 const FLAP_SPEED: int = -300
+
 var flying: bool = false
 var falling: bool = false
+
 const START_POS = Vector2(100, 400)
 
-
-#bleh
 func _ready():
 	reset()
 
@@ -38,4 +38,5 @@ func _physics_process(delta):
 			get_tree().current_scene.end_game()
 
 func flap():
-	velocity.y = FLAP_SPEED
+	if flying:
+		velocity.y = FLAP_SPEED
