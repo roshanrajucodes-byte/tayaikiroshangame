@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dum48xhebe5xu"]
 
-[ext_resource type="Script" uid="uid://csrycf7tgona" path="res://player.gd" id="1_onrkg"]
+[ext_resource type="Script" uid="uid://csrycf7tgona" path="res://Scenes/player.gd" id="1_onrkg"]
 [ext_resource type="Texture2D" uid="uid://df2g5wkrknrfo" path="res://addons/New Piskel (2)/l0_cat6.png" id="2_n7ghd"]
 [ext_resource type="Texture2D" uid="uid://cv5ogxyo4qlyo" path="res://addons/New Piskel (2)/l0_cat1.png" id="3_nvl01"]
 [ext_resource type="Texture2D" uid="uid://dw4wy8uqitup4" path="res://addons/New Piskel (2)/l0_cat7.png" id="4_ivps1"]
@@ -10,10 +10,10 @@
 [ext_resource type="Texture2D" uid="uid://brlmi3eoxed1y" path="res://addons/New Piskel (2)/l0_cat2.png" id="8_u1c27"]
 [ext_resource type="Texture2D" uid="uid://dgvje4uf0clfl" path="res://addons/New Piskel (2)/l0_cat8.png" id="9_op7ga"]
 [ext_resource type="Texture2D" uid="uid://dk54iusmf8l34" path="res://addons/New Piskel (2)/l0_cat9.png" id="10_q13i1"]
-[ext_resource type="Script" uid="uid://6uop5ykwi6xg" path="res://canvas_layer.gd" id="11_ivps1"]
-[ext_resource type="Texture2D" uid="uid://dvg5ybr4rcfxj" path="res://New Piskel (7).png" id="11_nvl01"]
-[ext_resource type="Script" uid="uid://b7pmtcek4sa88" path="res://canvas_layer_2.gd" id="13_bwjto"]
-[ext_resource type="Texture2D" uid="uid://bj4wfoq0xvk60" path="res://New Piskel/l0_sprite_1.png" id="13_urp6f"]
+[ext_resource type="Script" uid="uid://6uop5ykwi6xg" path="res://Scenes/canvas_layer.gd" id="11_ivps1"]
+[ext_resource type="Texture2D" uid="uid://dvg5ybr4rcfxj" path="res://New Piskel/New Piskel (7).png" id="11_nvl01"]
+[ext_resource type="Script" uid="uid://b7pmtcek4sa88" path="res://Scenes/canvas_layer_2.gd" id="13_bwjto"]
+[ext_resource type="Texture2D" uid="uid://y5o6spslbtiv" path="res://New Piskel/l0_sprite_1.png" id="13_urp6f"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_aui74"]
 

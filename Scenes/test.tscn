@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://l8ot8nqhadik"]
+
+[ext_resource type="Script" uid="uid://b3bh3drg6b2ec" path="res://Scenes/test.gd" id="1_37kl0"]
+
+[node name="Node2D" type="Node2D" unique_id=751566665]
+script = ExtResource("1_37kl0")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=914528107]

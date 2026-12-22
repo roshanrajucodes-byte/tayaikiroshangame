@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://slwek3tglpe"]
 
-[ext_resource type="Script" uid="uid://b3bh3drg6b2ec" path="res://test.gd" id="1_ksn51"]
-[ext_resource type="PackedScene" uid="uid://biv0qhlggja04" path="res://EventBar.tscn" id="2_41kux"]
+[ext_resource type="Script" uid="uid://b3bh3drg6b2ec" path="res://Scenes/test.gd" id="1_ksn51"]
+[ext_resource type="PackedScene" uid="uid://biv0qhlggja04" path="res://Scenes/EventBar.tscn" id="2_41kux"]
 
 [node name="test" type="Control" unique_id=1875654737]
 layout_mode = 3

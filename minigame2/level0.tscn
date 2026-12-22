@@ -1,13 +1,13 @@
 [gd_scene format=4 uid="uid://d0ec5xwcpeysd"]
 
-[ext_resource type="Script" uid="uid://csxk2ff2ueqyo" path="res://level0.gd" id="1_4o5fo"]
+[ext_resource type="Script" uid="uid://csxk2ff2ueqyo" path="res://Scenes/level0.gd" id="1_4o5fo"]
 [ext_resource type="Texture2D" uid="uid://dnhl4muqx4p4b" path="res://New Piskel/New Piskel (12).png" id="2_rst0p"]
-[ext_resource type="Script" uid="uid://bhx1qxjya0et0" path="res://character_body_2d.gd" id="3_705b3"]
+[ext_resource type="Script" uid="uid://bhx1qxjya0et0" path="res://Scenes/character_body_2d.gd" id="3_705b3"]
 [ext_resource type="Texture2D" uid="uid://dw4wy8uqitup4" path="res://addons/New Piskel (2)/l0_cat7.png" id="4_c3oto"]
 [ext_resource type="Texture2D" uid="uid://5rskqcrgqylv" path="res://New Piskel/New Piskel (11).png" id="5_woom0"]
-[ext_resource type="Script" uid="uid://f80oiyo3gb30" path="res://spot.gd" id="6_4juhk"]
-[ext_resource type="Texture2D" uid="uid://7mp3ud1iirsm" path="res://icon.svg" id="7_r2w85"]
-[ext_resource type="Script" uid="uid://r5306kurs7qc" path="res://box.gd" id="8_n5bdg"]
+[ext_resource type="Script" uid="uid://f80oiyo3gb30" path="res://Scenes/spot.gd" id="6_4juhk"]
+[ext_resource type="Texture2D" uid="uid://7mp3ud1iirsm" path="res://Scenes/icon.svg" id="7_r2w85"]
+[ext_resource type="Script" uid="uid://r5306kurs7qc" path="res://Scenes/box.gd" id="8_n5bdg"]
 [ext_resource type="Texture2D" uid="uid://nwvulqcpv1jb" path="res://New Piskel/New Piskel (10).png" id="9_jjgnb"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_clajs"]

@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bhefbnpcejyj3"]
 
-[ext_resource type="Script" uid="uid://bi8sch1uw5v5q" path="res://menu_main.gd" id="1_1pa77"]
-[ext_resource type="Texture2D" uid="uid://57ncv5mova6s" path="res://l0_cat2 (3).png" id="2_plom5"]
+[ext_resource type="Script" uid="uid://bi8sch1uw5v5q" path="res://Scenes/menu_main.gd" id="1_1pa77"]
+[ext_resource type="Texture2D" uid="uid://57ncv5mova6s" path="res://New Piskel/l0_cat2 (3).png" id="2_plom5"]
 
 [node name="MenuMain" type="Control" unique_id=765791712]
 layout_mode = 3

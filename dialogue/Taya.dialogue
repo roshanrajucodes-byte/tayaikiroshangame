@@ -27,7 +27,7 @@ if not GameState.talked_to_taya:
 	Game: would you like to enter the dream dimension
 	- Yes
 		Game:  teleporting
-		$> get_tree().change_scene_to_file("res://dream_tile_map_layer.tscn")
+		$> get_tree().change_scene_to_file("res://Scenes/dream_tile_map_layer.tscn")
 		 => END
 
 

@@ -13,7 +13,7 @@ config_version=5
 config/name="tayakigame"
 run/main_scene="uid://bhefbnpcejyj3"
 config/features=PackedStringArray("4.8", "GL Compatibility")
-config/icon="res://icon.svg"
+config/icon="res://Scenes/icon.svg"
 
 [autoload]
 

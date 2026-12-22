@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cnyw3bilrdij0"]
 
-[ext_resource type="Script" uid="uid://c1716w5j2jub6" path="res://catflap.gd" id="1_b0l6u"]
-[ext_resource type="Texture2D" uid="uid://bj4wfoq0xvk60" path="res://New Piskel/l0_sprite_1.png" id="2_3l2dc"]
+[ext_resource type="Script" uid="uid://c1716w5j2jub6" path="res://Scenes/catflap.gd" id="1_b0l6u"]
+[ext_resource type="Texture2D" uid="uid://y5o6spslbtiv" path="res://New Piskel/l0_sprite_1.png" id="2_3l2dc"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_1jqld"]
 radius = 20.0

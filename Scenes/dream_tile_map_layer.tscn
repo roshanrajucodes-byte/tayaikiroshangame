@@ -1,8 +1,8 @@
 [gd_scene format=4 uid="uid://dhltkpciqmw4v"]
 
 [ext_resource type="Texture2D" uid="uid://cx0rg5iia8iu7" path="res://aseprite/tilemapdreamdimension.png" id="1_u7wrt"]
-[ext_resource type="Script" uid="uid://j4de3gb28b15" path="res://area_2d.gd" id="2_8wejn"]
-[ext_resource type="PackedScene" uid="uid://dum48xhebe5xu" path="res://player.tscn" id="2_ssbck"]
+[ext_resource type="Script" uid="uid://j4de3gb28b15" path="res://Scenes/area_2d.gd" id="2_8wejn"]
+[ext_resource type="PackedScene" uid="uid://dum48xhebe5xu" path="res://Scenes/player.tscn" id="2_ssbck"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ssbck"]
 texture = ExtResource("1_u7wrt")

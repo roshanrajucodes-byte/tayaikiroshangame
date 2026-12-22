@@ -1,14 +1,14 @@
 [gd_scene format=3 uid="uid://cs3knol0cfjud"]
 
-[ext_resource type="Script" uid="uid://buietxonb53fy" path="res://main.gd" id="1_2uve7"]
-[ext_resource type="Texture2D" uid="uid://cmbqdsp5rbi3d" path="res://New Piskel (15).png" id="2_xqse8"]
-[ext_resource type="Script" uid="uid://u0v27one4b50" path="res://minigameplayer.gd" id="2_yjd46"]
-[ext_resource type="Texture2D" uid="uid://y5o6spslbtiv" path="res://New Piskel (1)/l0_sprite_1.png" id="4_vhulg"]
-[ext_resource type="Texture2D" uid="uid://btc8adfwy70vc" path="res://New Piskel (1)/l0_sprite_2.png" id="5_4320w"]
-[ext_resource type="Texture2D" uid="uid://dwd7get31q8mb" path="res://New Piskel (1)/l0_sprite_3.png" id="6_jamaj"]
-[ext_resource type="Script" uid="uid://6uop5ykwi6xg" path="res://canvas_layer.gd" id="7_4320w"]
-[ext_resource type="Texture2D" uid="uid://dvg5ybr4rcfxj" path="res://New Piskel (7).png" id="8_jamaj"]
-[ext_resource type="Texture2D" uid="uid://bj4wfoq0xvk60" path="res://New Piskel/l0_sprite_1.png" id="9_jamaj"]
+[ext_resource type="Script" uid="uid://buietxonb53fy" path="res://Scenes/main.gd" id="1_2uve7"]
+[ext_resource type="Texture2D" uid="uid://cmbqdsp5rbi3d" path="res://Scenes/New Piskel (15).png" id="2_xqse8"]
+[ext_resource type="Script" uid="uid://u0v27one4b50" path="res://Scenes/minigameplayer.gd" id="2_yjd46"]
+[ext_resource type="Texture2D" uid="uid://y5o6spslbtiv" path="res://New Piskel/l0_sprite_1.png" id="4_vhulg"]
+[ext_resource type="Texture2D" uid="uid://b1g1ythsixbns" path="res://New Piskel/l0_sprite_2.png" id="5_4320w"]
+[ext_resource type="Texture2D" uid="uid://dwd7get31q8mb" path="res://New Piskel/l0_sprite_3.png" id="6_jamaj"]
+[ext_resource type="Script" uid="uid://6uop5ykwi6xg" path="res://Scenes/canvas_layer.gd" id="7_4320w"]
+[ext_resource type="Texture2D" uid="uid://dvg5ybr4rcfxj" path="res://New Piskel/New Piskel (7).png" id="8_jamaj"]
+[ext_resource type="Texture2D" uid="uid://y5o6spslbtiv" path="res://New Piskel/l0_sprite_1.png" id="9_jamaj"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lfkbx"]
 size = Vector2(53, 118)
