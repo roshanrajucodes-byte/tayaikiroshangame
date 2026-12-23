@@ -3,8 +3,6 @@
 [ext_resource type="Script" uid="uid://buietxonb53fy" path="res://Scenes/main.gd" id="1_2uve7"]
 [ext_resource type="Texture2D" uid="uid://cmbqdsp5rbi3d" path="res://Scenes/New Piskel (15).png" id="2_xqse8"]
 [ext_resource type="Script" uid="uid://u0v27one4b50" path="res://Scenes/minigameplayer.gd" id="2_yjd46"]
-[ext_resource type="Texture2D" uid="uid://y5o6spslbtiv" path="res://New Piskel/l0_sprite_1.png" id="4_vhulg"]
-[ext_resource type="Texture2D" uid="uid://b1g1ythsixbns" path="res://New Piskel/l0_sprite_2.png" id="5_4320w"]
 [ext_resource type="Texture2D" uid="uid://dwd7get31q8mb" path="res://New Piskel/l0_sprite_3.png" id="6_jamaj"]
 [ext_resource type="Script" uid="uid://6uop5ykwi6xg" path="res://Scenes/canvas_layer.gd" id="7_4320w"]
 [ext_resource type="Texture2D" uid="uid://dvg5ybr4rcfxj" path="res://New Piskel/New Piskel (7).png" id="8_jamaj"]
@@ -17,10 +15,7 @@ size = Vector2(53, 118)
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("4_vhulg")
-}, {
-"duration": 1.0,
-"texture": ExtResource("5_4320w")
+"texture": ExtResource("9_jamaj")
 }, {
 "duration": 1.0,
 "texture": ExtResource("6_jamaj")
@@ -97,6 +92,6 @@ text = "Taiyaki Cooked:  0"
 [node name="L0Sprite1" type="Sprite2D" parent="." unique_id=429151139]
 position = Vector2(891.99994, 20)
 scale = Vector2(2.28125, 2.34375)
-texture = ExtResource("9_jamaj")
+texture = ExtResource("8_jamaj")
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

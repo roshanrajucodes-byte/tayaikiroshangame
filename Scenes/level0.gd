@@ -23,4 +23,4 @@ func go_next_level():
 		get_tree().change_scene_to_file("res://minigame2/level2.tscn")
 
 	elif current_path.ends_with("level2.tscn"):
-		get_tree().change_scene_to_file("res://game.tscn")
+		get_tree().change_scene_to_file("res://Scenes/game.tscn")

@@ -9,7 +9,7 @@ func _process(delta: float) -> void:
 		GameState.taiyaki_caught -= 1
 		queue_free()
 	if GameState.taiyaki_caught == 0:
-		get_tree().change_scene_to_file("res://game.tscn")
+		get_tree().change_scene_to_file("res://Scenes/game.tscn")
 func _on_body_entered(body: Node2D) -> void:
 	get_parent().update_score()
 	GameState.taiyaki_caught -= 1

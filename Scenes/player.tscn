@@ -13,7 +13,6 @@
 [ext_resource type="Script" uid="uid://6uop5ykwi6xg" path="res://Scenes/canvas_layer.gd" id="11_ivps1"]
 [ext_resource type="Texture2D" uid="uid://dvg5ybr4rcfxj" path="res://New Piskel/New Piskel (7).png" id="11_nvl01"]
 [ext_resource type="Script" uid="uid://b7pmtcek4sa88" path="res://Scenes/canvas_layer_2.gd" id="13_bwjto"]
-[ext_resource type="Texture2D" uid="uid://y5o6spslbtiv" path="res://New Piskel/l0_sprite_1.png" id="13_urp6f"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_aui74"]
 
@@ -141,4 +140,4 @@ text = "Test"
 [node name="L0Sprite1" type="Sprite2D" parent="CanvasLayer2" unique_id=1752168566]
 position = Vector2(802, 17)
 scale = Vector2(2.625, 2.34375)
-texture = ExtResource("13_urp6f")
+texture = ExtResource("11_nvl01")

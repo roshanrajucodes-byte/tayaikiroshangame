@@ -10,7 +10,7 @@ if  not  GameState.start_flappy_bird_complete:
 		 Very well the first challenge is getting 15 in my highly suphisticated and extreamily hard flappy game
 		Good luck 
 		$> GameState.start_flappy_bird_complete = true
-		$> get_tree().change_scene_to_file("res://flappy_bird.tscn")
+		$> get_tree().change_scene_to_file("res://Scenes/flappy_bird.tscn")
 	- No
 		$> get_tree().change_scene_to_file("res://hell ending.tscn")
 => END

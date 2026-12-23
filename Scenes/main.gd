@@ -1,7 +1,7 @@
 extends Node
 
 var score = 0
-var taiyaki_scene = preload("res://taiyaki.tscn")
+var taiyaki_scene = preload("res://Scenes/taiyaki.tscn")
 
 func _on_timer_timeout() -> void:
 	var taiyaki = taiyaki_scene.instantiate()
