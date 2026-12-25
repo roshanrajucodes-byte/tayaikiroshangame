@@ -41,22 +41,22 @@ size = Vector2(290, 56)
 [node name="TileMapLayer" parent="." unique_id=267547422 instance=ExtResource("1_25uw4")]
 scale = Vector2(2, 2)
 
-[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=391954748 groups=["player"]]
+[node name="Player" type="CharacterBody2D" parent="." unique_id=391954748 groups=["player"]]
 position = Vector2(146, 78)
 scale = Vector2(1.2, 1.2)
 script = ExtResource("2_tynux")
 metadata/_edit_group_ = true
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CharacterBody2D" unique_id=1174244449]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Player" unique_id=1174244449]
 scale = Vector2(1.2, 1.2)
 sprite_frames = SubResource("SpriteFrames_0n2te")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=1309547759]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=1309547759]
 position = Vector2(1, 3.5)
 scale = Vector2(1.2, 1.2)
 shape = SubResource("RectangleShape2D_6xinw")
 
-[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=1452375893]
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=1452375893]
 
 [node name="Killbox" type="Area2D" parent="." unique_id=1186477435 groups=["player"]]
 script = ExtResource("6_25uw4")

@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://ccot5f13jdlw7"]
+
+[ext_resource type="Script" uid="uid://cbdtwvis2twcg" path="res://Scenes/sliderplayer.gd" id="1_nkkpc"]
+[ext_resource type="Texture2D" uid="uid://nwvulqcpv1jb" path="res://New Piskel/New Piskel (10).png" id="1_tgd0s"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1vo6f"]
+size = Vector2(32, 30)
+
+[node name="Player" type="CharacterBody2D" unique_id=2074585403]
+script = ExtResource("1_nkkpc")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1217185530]
+shape = SubResource("RectangleShape2D_1vo6f")
+
+[node name="NewPiskel(10)" type="Sprite2D" parent="." unique_id=1302436834]
+texture = ExtResource("1_tgd0s")

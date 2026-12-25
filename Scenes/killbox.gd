@@ -1,5 +1,5 @@
 extends Area2D
-@onready var player: CharacterBody2D = $"../CharacterBody2D"
+@onready var player: CharacterBody2D = $"../Player"
 @onready var area_2d_2: Area2D = $"../Area2D2"
 
 # Called when the node enters the scene tree for the first time.

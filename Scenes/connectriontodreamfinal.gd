@@ -13,5 +13,6 @@ func _process(delta: float) -> void:
 
 func _on_body_entered(body: Node2D) -> void:
 	print("test")
-	if body.name == "player":
+	if body.name == "Player":
+		print("test")
 		get_tree().change_scene_to_file("res://Scenes/dreamdimensionfinal.tscn")
