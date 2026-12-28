@@ -12,6 +12,6 @@ func _ready() -> void:
 		animation = "3 tower"
 	else:
 		animation = "default"
-
+	#animation change
 	play()
 	print("Current animation: ", animation)

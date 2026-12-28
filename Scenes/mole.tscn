@@ -1,20 +1,23 @@
 [gd_scene format=3 uid="uid://c15q4vkueup67"]
 
 [ext_resource type="Script" uid="uid://ctgbcwvnawmb1" path="res://Scenes/mole.gd" id="1_756yi"]
-[ext_resource type="Texture2D" uid="uid://bej10ildq2l1f" path="res://New Piskel/New Piskel 2.png" id="2_owylb"]
+[ext_resource type="Texture2D" uid="uid://dvg5ybr4rcfxj" path="res://New Piskel/New Piskel (7).png" id="2_756yi"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_v0rc4"]
-size = Vector2(33, 33)
+size = Vector2(34, 48)
 
 [node name="Area2D" type="Area2D" unique_id=1734948680]
 script = ExtResource("1_756yi")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1972078143]
-modulate = Color(1, 0.30023932, 0.17286134, 1)
-texture = ExtResource("2_owylb")
+modulate = Color(1, 0.8131287, 0.5171869, 1)
+position = Vector2(1.9167611e-07, -4.3850384)
+rotation = 1.5707964
+scale = Vector2(2.725935, 3)
+texture = ExtResource("2_756yi")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1736546427]
-position = Vector2(0.5, -0.5)
+position = Vector2(1, -10)
 shape = SubResource("RectangleShape2D_v0rc4")
 
 [node name="Timer" type="Timer" parent="." unique_id=854688136]
