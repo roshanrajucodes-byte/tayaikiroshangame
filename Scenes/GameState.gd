@@ -16,3 +16,4 @@ var talked_to_taya
 var flappy_bird_complete = false
 var start_flappy_bird_complete
 var sliderminigame
+var wackamole

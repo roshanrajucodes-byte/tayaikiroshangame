@@ -5,3 +5,4 @@ extends Node2D # Or whatever root node type that scene uses
 
 func _on_target_update_score(new_count: int) -> void:
 	label.text = "Clicked! Total: %d" % new_count
+	

@@ -23,7 +23,7 @@ func _ready() -> void:
 		if not update_score.is_connected(parent.score_update):
 			update_score.connect(parent.score_update)
 	print("[DEBUG] Ready | init_pos=", init_pos, " | hitable=", hitable)
-
+	
 	
 
 
