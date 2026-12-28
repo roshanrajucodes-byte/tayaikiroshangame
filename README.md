@@ -1,13 +1,14 @@
 ﻿# tayaikiroshangame
 
 Taiyaki is a cat who like taiyaki (owner named him that)
-He has lost his memory and meets glep a alien who runs the shak(Idk dawg im cooking up lore)
--note lore has not been implemented yet
+He has lost his memory and meets glep a alien who runs the shake he completes gleps tasks heads up north to garry the dwarf where he pushes boxes and learns more. You finally can head to taya a cat and enter the dream dimesnion which i havent fully shipped yet it is in the WIP stage as I am working out minigame and lore for that dimension and will be the final update for chapter one
 
-Right now  all you know is ur a cat and glep the alien shak guy
-you fish taiyaki 
 
-controls: arrow key and left click
+-note lore is still in the works/ Dream dimension is incomplete and not published
+
+
+controls: arrow key, left click, e 
+
 
 
 AI USAGE:
