@@ -31,6 +31,8 @@ elif GameState.sliderminigame and not GameState.wackamole:
 	Tumor:  Well this task should BE THE END OF YOU MERE MORTAL CAT
 	Tumor:  YOU WILL BE PLAYING WACKTHE TAIYAKI
 	Tumor: move your mouse over the taiyaki that pops up and click
+	Tumor: GET 15 in 30 seconds and you pass
+	Tumor:  ELSE YOU WILL BE STUCK THERE FOR A ETERNITIY TILL YOU DO
 	Tumor: GOOD LUCK!!!
 	$> GameState.get_tree().change_scene_to_file("res://Scenes/mole_scene.tscn")
 

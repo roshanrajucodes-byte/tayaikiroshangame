@@ -84,3 +84,7 @@ offset_top = 62.0
 offset_right = 158.0
 offset_bottom = 113.0
 text = "Score:"
+
+[node name="TimerLabel" type="Label" parent="." unique_id=453644410]
+offset_right = 40.0
+offset_bottom = 23.0
