@@ -16,6 +16,6 @@ scale = Vector2(-3, 3)
 texture = ExtResource("2_hw4vw")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=564084412]
-position = Vector2(3, -3)
+position = Vector2(5, -1.9999999)
 rotation = -1.5636805
 shape = SubResource("CapsuleShape2D_a81be")

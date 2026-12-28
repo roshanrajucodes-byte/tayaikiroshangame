@@ -18,7 +18,7 @@ if not GameState.talked_to_gary:
 	Garry: Use arrow keys to move the boxes if you get stuck use e to reset
 	$> GameState.talked_to_gary = true 
 	
-	$> get_tree().change_scene_to_file("res://minigame2/level0.tscn")
+	$> LevelTransition.change_scene_to("res://minigame2/level0.tscn")
 
 elif not GameState.talked_to_gary_final:
 	Garry: Hey thanks

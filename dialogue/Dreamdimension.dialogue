@@ -13,7 +13,7 @@ if not GameState.start_flappy_bird_complete:
 		Tumor: Very well! The first challenge is getting 15 in my highly sophisticated and extremely hard Flappy Bird game.
 		Tumor: Good luck! Use mouse left click to jump.
 		$> GameState.start_flappy_bird_complete = true
-		$> GameState.get_tree().change_scene_to_file("res://Scenes/flappy_bird.tscn")
+		$> LevelTransition.change_scene_to("res://Scenes/flappy_bird.tscn")
 
 	- No
 		$> GameState.get_tree().change_scene_to_file("res://hell ending.tscn")
@@ -24,7 +24,7 @@ elif GameState.start_flappy_bird_complete and not GameState.sliderminigame:
 	Tumor: Something a dumb cat like you wouldn't know.
 	Tumor: Good luck!
 	Tumor: Use arrow keys to move.
-	$> GameState.get_tree().change_scene_to_file("res://Scenes/sliderminigame.tscn")
+	$> LevelTransition.change_scene_to("res://Scenes/sliderminigame.tscn")
 elif GameState.sliderminigame and not GameState.wackamole:
 	Tumor: HOW HOW?
 	Tumor:  THAT TASK SHOULD HAVE BEEN IMPOSSIBLE FOR A CAT
@@ -34,6 +34,6 @@ elif GameState.sliderminigame and not GameState.wackamole:
 	Tumor: GET 15 in 30 seconds and you pass
 	Tumor:  ELSE YOU WILL BE STUCK THERE FOR A ETERNITIY TILL YOU DO
 	Tumor: GOOD LUCK!!!
-	$> GameState.get_tree().change_scene_to_file("res://Scenes/mole_scene.tscn")
+	$> LevelTransition.change_scene_to("res://Scenes/mole_scene.tscn")
 
 => END
