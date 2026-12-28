@@ -12,5 +12,5 @@ controls: arrow key, left click, e
 
 
 AI USAGE:
-i used ai to debug as my code was taken from yt tutorials from 2022-24 and godot has changed also a bunch of my code that i wrote wwas srtaight bs. but it has only been used to debug i did not have it write code
+i used ai to debug as my code was taken from yt tutorials from 2022-24 and godot has changed also a bunch of my code that i wrote was straight bs this was only for the fishing minigame and boxpusher everything else was made without tutorial or ai
 
