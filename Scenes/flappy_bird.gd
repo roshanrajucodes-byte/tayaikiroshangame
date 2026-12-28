@@ -85,7 +85,7 @@ func add_score():
 		game_over = true
 		$PipeTimer.stop()
 		GameState.flappy_bird_complete = true
-		get_tree().change_scene_to_file("res://dreamdimensionfinal.tscn")
+		get_tree().change_scene_to_file("res://Scenes/dreamdimensionfinal.tscn")
 
 func end_game():
 	if game_over or not game_running:

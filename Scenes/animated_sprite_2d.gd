@@ -5,7 +5,9 @@ func _ready() -> void:
 	print("Flappy complete: ", GameState.flappy_bird_complete)
 	print("Available animations: ", sprite_frames.get_animation_names())
 
-	if GameState.flappy_bird_complete:
+	if GameState.sliderminigame:
+		animation = "2 tower"
+	elif GameState.flappy_bird_complete:
 		animation = "3 tower"
 	else:
 		animation = "default"

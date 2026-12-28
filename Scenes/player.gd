@@ -4,8 +4,12 @@ extends CharacterBody2D
 @onready var ray_cast2d: RayCast2D = $RayCast2D
 @onready var label: Label = $CanvasLayer2/Label
 
-
-
+func _ready() -> void:
+	pass
+	if GameState.flappy_bird_complete or GameState.sliderminigame:
+		position = Vector2(-688,-77)
+	
+	
 var lastDirection: Vector2 = Vector2.DOWN
 
 func _physics_process(delta: float) -> void:

@@ -1,10 +1,11 @@
 [gd_scene format=3 uid="uid://cnyw3bilrdij0"]
 
 [ext_resource type="Script" uid="uid://c1716w5j2jub6" path="res://Scenes/catflap.gd" id="1_b0l6u"]
-[ext_resource type="Texture2D" uid="uid://y5o6spslbtiv" path="res://New Piskel/l0_sprite_1.png" id="2_3l2dc"]
+[ext_resource type="Texture2D" uid="uid://dvg5ybr4rcfxj" path="res://New Piskel/New Piskel (7).png" id="2_hw4vw"]
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_1jqld"]
-radius = 20.0
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_a81be"]
+radius = 18.0
+height = 62.5138
 
 [node name="catflap" type="CharacterBody2D" unique_id=1783327210]
 script = ExtResource("1_b0l6u")
@@ -12,8 +13,9 @@ script = ExtResource("1_b0l6u")
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=908367467]
 position = Vector2(1, -2)
 scale = Vector2(-3, 3)
-texture = ExtResource("2_3l2dc")
+texture = ExtResource("2_hw4vw")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=564084412]
-position = Vector2(1, 1)
-shape = SubResource("CircleShape2D_1jqld")
+position = Vector2(3, -3)
+rotation = -1.5636805
+shape = SubResource("CapsuleShape2D_a81be")
