@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://bfak3d6w4cfdg"]
+
+[ext_resource type="Texture2D" uid="uid://bej10ildq2l1f" path="res://New Piskel/New Piskel 2.png" id="1_f8e1k"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_f8e1k"]
+texture = ExtResource("1_f8e1k")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:1/0 = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSet" id="TileSet_ee056"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_f8e1k")
+
+[node name="MoleScene" type="Node2D" unique_id=2101252933]
+
+[node name="GodotMolehouse" type="Node" parent="." unique_id=577706617]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1011804549]
+tile_set = SubResource("TileSet_ee056")
+
+[node name="TileMapLayer2" type="TileMapLayer" parent="." unique_id=737394269]
+tile_set = SubResource("TileSet_ee056")
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=185803608]
+offset_right = 40.0
+offset_bottom = 23.0
