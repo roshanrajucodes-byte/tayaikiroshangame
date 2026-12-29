@@ -1,0 +1,98 @@
+[gd_scene format=3 uid="uid://dw5i6vfk0cypn"]
+
+[ext_resource type="Script" uid="uid://dmnx2ixng6y1c" path="res://Scenes/tayaplayer.gd" id="1_51uup"]
+[ext_resource type="Texture2D" uid="uid://c85y0ql0dpm7y" path="res://addons/New Piskel (2)/taya (6).png" id="1_dye62"]
+[ext_resource type="Texture2D" uid="uid://b2kalg4rlwfc1" path="res://addons/New Piskel (2)/taya (1).png" id="2_51uup"]
+[ext_resource type="Texture2D" uid="uid://y14e4qxqto21" path="res://addons/New Piskel (2)/taya (7).png" id="3_n2vep"]
+[ext_resource type="Texture2D" uid="uid://bau7cnn1udyea" path="res://addons/New Piskel (2)/taya (4).png" id="4_mvx0t"]
+[ext_resource type="Texture2D" uid="uid://di2w6fmojh1d4" path="res://addons/New Piskel (2)/taya (5).png" id="5_m1lo8"]
+[ext_resource type="Texture2D" uid="uid://dy336y758tg82" path="res://addons/New Piskel (2)/taya (2).png" id="6_wgrma"]
+[ext_resource type="Texture2D" uid="uid://ig8gytap7ms8" path="res://addons/New Piskel (2)/taya (3).png" id="7_5seqs"]
+[ext_resource type="Texture2D" uid="uid://g8g7uc8dy04y" path="res://addons/New Piskel (2)/taya (8).png" id="8_wmlnn"]
+[ext_resource type="Texture2D" uid="uid://bufi18e0fflfm" path="res://addons/New Piskel (2)/taya (9).png" id="9_7648q"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wfp1m"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_dye62")
+}],
+"loop": 1,
+"name": &"idle_down",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_51uup")
+}],
+"loop": 1,
+"name": &"idle_side",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_n2vep")
+}],
+"loop": 1,
+"name": &"idle_up",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_dye62")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_mvx0t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_m1lo8")
+}],
+"loop": 1,
+"name": &"run_down",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_51uup")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_wgrma")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_5seqs")
+}],
+"loop": 1,
+"name": &"run_side",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_n2vep")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_wmlnn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_7648q")
+}],
+"loop": 1,
+"name": &"run_up",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_eig3x"]
+size = Vector2(21, 27)
+
+[node name="taya" type="CharacterBody2D" unique_id=329211476]
+script = ExtResource("1_51uup")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=540783910]
+sprite_frames = SubResource("SpriteFrames_wfp1m")
+animation = &"idle_side"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=797437137]
+position = Vector2(0.5, 4.5)
+shape = SubResource("RectangleShape2D_eig3x")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1195627966]
+zoom = Vector2(9, 9)
