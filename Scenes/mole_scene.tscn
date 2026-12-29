@@ -79,12 +79,16 @@ z_index = -2
 position = Vector2(434, 272)
 
 [node name="ScoreLabel" type="Label" parent="." unique_id=185803608]
-offset_left = 82.0
-offset_top = 62.0
-offset_right = 158.0
-offset_bottom = 113.0
+offset_left = 63.0
+offset_top = 42.0
+offset_right = 181.0
+offset_bottom = 97.0
+theme_override_font_sizes/font_size = 40
 text = "Score:"
 
 [node name="TimerLabel" type="Label" parent="." unique_id=453644410]
-offset_right = 40.0
-offset_bottom = 23.0
+offset_left = 818.0
+offset_top = 32.0
+offset_right = 971.0
+offset_bottom = 100.0
+theme_override_font_sizes/font_size = 40

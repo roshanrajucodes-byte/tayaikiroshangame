@@ -5,8 +5,7 @@ extends CharacterBody2D
 @onready var label: Label = $CanvasLayer2/Label
 
 func _ready() -> void:
-	pass
-	if GameState.flappy_bird_complete or GameState.sliderminigame:
+	if GameState.flappy_bird_complete or GameState.sliderminigame or GameState.wackamole:
 		position = Vector2(-688,-77)
 	
 	

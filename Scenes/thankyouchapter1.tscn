@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://dbto88ewhnmoc"]
+
+[node name="Node2D" type="Node2D" unique_id=1798949455]
+
+[node name="Label" type="Label" parent="." unique_id=462507843]
+offset_top = 29.0
+offset_right = 3422.0
+offset_bottom = 611.0
+theme_override_font_sizes/font_size = 30
+text = "Dear player this is the end of chapter one I would like to
+ thank you for playing my game dont worry I will add more soon. 
+This is currently the most massive godot project with
+ over 25 scripts and so many scenes. 
+I have currently spent over roughly 
+40 hrs on this project and has been supper fun and Ive enjoyed the 
+whole process
+ and you playing it till the end fills me with joy .
+I was planning on making a animation then I reliease oh shoot Im to dumb for 
+that I'll figure out a animation or make something but
+ Thank You and I hope you are here for the next Chapter of Taiyaki 
+
+CHAPTER 2: TAYA"

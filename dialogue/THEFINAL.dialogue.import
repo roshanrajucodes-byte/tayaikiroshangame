@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://b46l1qp5padvy"
+path="res://.godot/imported/THEFINAL.dialogue-68abf1891db283e731d673370924fb42.tres"
+
+[deps]
+
+source_file="res://dialogue/THEFINAL.dialogue"
+dest_files=["res://.godot/imported/THEFINAL.dialogue-68abf1891db283e731d673370924fb42.tres"]
+
+[params]
+
+defaults=true
