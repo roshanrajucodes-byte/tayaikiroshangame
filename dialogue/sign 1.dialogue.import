@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://bloaa4aruxp6e"
+path="res://.godot/imported/sign 1.dialogue-3c82747c368c448fb8baf133acfc7c46.tres"
+
+[deps]
+
+source_file="res://dialogue/sign 1.dialogue"
+dest_files=["res://.godot/imported/sign 1.dialogue-3c82747c368c448fb8baf133acfc7c46.tres"]
+
+[params]
+
+defaults=true

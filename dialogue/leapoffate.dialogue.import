@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://bcnbaf6oescfp"
+path="res://.godot/imported/leapoffate.dialogue-deeb278b0fd38735804e54c99fcb5db3.tres"
+
+[deps]
+
+source_file="res://dialogue/leapoffate.dialogue"
+dest_files=["res://.godot/imported/leapoffate.dialogue-deeb278b0fd38735804e54c99fcb5db3.tres"]
+
+[params]
+
+defaults=true

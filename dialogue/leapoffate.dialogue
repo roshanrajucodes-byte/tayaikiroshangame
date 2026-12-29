@@ -1,0 +1,8 @@
+~ start
+Game: Would you like to take a leap of fate?
+- yes
+	Game: works
+	#$>  LevelTransition.change_scene_to()
+- no
+	Game:  test
+=> END
