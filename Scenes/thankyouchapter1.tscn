@@ -4,8 +4,8 @@
 
 [node name="Label" type="Label" parent="." unique_id=462507843]
 offset_top = 29.0
-offset_right = 3422.0
-offset_bottom = 611.0
+offset_right = 1131.0
+offset_bottom = 805.0
 theme_override_font_sizes/font_size = 30
 text = "Dear player this is the end of chapter one I would like to
  thank you for playing my game dont worry I will add more soon. 
