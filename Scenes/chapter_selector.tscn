@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://b04jkt1bk5llf"]
+
+[ext_resource type="Texture2D" uid="uid://57ncv5mova6s" path="res://New Piskel/l0_cat2 (3).png" id="1_6rg4n"]
+[ext_resource type="Script" uid="uid://glw5ycrqwxfb" path="res://Scenes/chapter_selector.gd" id="1_xwenx"]
+
+[node name="ChapterSelector" type="Control" unique_id=83777958]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_xwenx")
+
+[node name="L0Cat2(3)" type="Sprite2D" parent="." unique_id=2079250710]
+position = Vector2(577.5, 324.5)
+scale = Vector2(4.045139, 4.04321)
+texture = ExtResource("1_6rg4n")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=399194533]
+layout_mode = 0
+offset_top = 230.0
+offset_right = 264.0
+offset_bottom = 388.0
+
+[node name="Chapter1" type="Button" parent="VBoxContainer" unique_id=23456753]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Chapter 1"
+
+[node name="Chapter2" type="Button" parent="VBoxContainer" unique_id=1416095003]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Chapter 2"
+
+[node name="Return" type="Button" parent="VBoxContainer" unique_id=309613711]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Main Menu"
+
+[node name="Label" type="Label" parent="." unique_id=2014846115]
+layout_mode = 0
+offset_left = 230.0
+offset_top = 13.0
+offset_right = 446.0
+offset_bottom = 97.0
+theme_override_font_sizes/font_size = 58
+text = "TAIYAKI"
+
+[node name="Label2" type="Label" parent="." unique_id=1003654873]
+layout_mode = 0
+offset_left = 462.0
+offset_top = 19.0
+offset_right = 634.0
+offset_bottom = 99.0
+text = "A game about a
+ cat who liked taiyaki"
+
+[connection signal="pressed" from="VBoxContainer/Chapter1" to="." method="_on_chapter_1_pressed"]
+[connection signal="pressed" from="VBoxContainer/Chapter2" to="." method="_on_chapter_2_pressed"]
+[connection signal="pressed" from="VBoxContainer/Return" to="." method="_on_return_pressed"]
