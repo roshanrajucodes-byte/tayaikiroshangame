@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bi8sch1uw5v5q" path="res://Scenes/menu_main.gd" id="1_1pa77"]
 [ext_resource type="Texture2D" uid="uid://57ncv5mova6s" path="res://New Piskel/l0_cat2 (3).png" id="2_plom5"]
+[ext_resource type="Script" uid="uid://bicp71kyg4jtj" path="res://Scenes/button.gd" id="3_stxgw"]
 
 [node name="MenuMain" type="Control" unique_id=765791712]
 layout_mode = 3
@@ -31,16 +32,19 @@ grow_vertical = 2
 layout_mode = 2
 theme_override_font_sizes/font_size = 34
 text = "Play"
+script = ExtResource("3_stxgw")
 
 [node name="Options" type="Button" parent="VBoxContainer" unique_id=1337174438]
 layout_mode = 2
 theme_override_font_sizes/font_size = 32
 text = "Options"
+script = ExtResource("3_stxgw")
 
 [node name="Quit" type="Button" parent="VBoxContainer" unique_id=1474442446]
 layout_mode = 2
 theme_override_font_sizes/font_size = 32
 text = "Quit Game"
+script = ExtResource("3_stxgw")
 
 [node name="Label" type="Label" parent="." unique_id=552138473]
 layout_mode = 0
