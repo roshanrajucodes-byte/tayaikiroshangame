@@ -12,7 +12,16 @@ extends Node2D
 
 @export var start_delay: float = 3.0
 
+@export var water_queen_rotation_amount: float = 5.0
+@export var water_queen_rotation_speed: float = 3.0
+
+@export var next_scene: String = "res://game.tscn"
+
 @onready var audio_player: AudioStreamPlayer2D = $AudioStreamPlayer2D
+@onready var water_queen: Sprite2D = $Waterqueen
+
+var water_queen_original_rotation: float
+var rotation_time: float = 0.0
 
 var song_beat: float = 0.0
 var score: int = 0
@@ -31,6 +40,7 @@ var lane_flash: Array = [0.0, 0.0, 0.0, 0.0]
 
 var countdown: float = 0.0
 var game_started: bool = false
+var scene_changing: bool = false
 
 var lane_colors: Array = [
 	Color(0.2, 0.8, 1.0),
@@ -52,10 +62,11 @@ var notes = [
 
 func _ready() -> void:
 	countdown = start_delay
+	water_queen_original_rotation = water_queen.rotation
 
 
 func _unhandled_input(event: InputEvent) -> void:
-	if not game_started:
+	if not game_started or scene_changing:
 		return
 
 	if event.is_action_pressed("ui_left"):
@@ -101,19 +112,19 @@ func _handle_lane_press(lane: int) -> void:
 	if closest_diff <= perfect_window:
 		perfect_hits += 1
 		score += base_points * 3
-		GameState.rythmscore = score 
+		GameState.rythmscore = score
 		_show_judgment("PERFECT!", Color.GOLD)
 
 	elif closest_diff <= great_window:
 		great_hits += 1
 		score += base_points * 2
-		GameState.rythmscore = score 
+		GameState.rythmscore = score
 		_show_judgment("GREAT!", Color.GREEN)
 
 	elif closest_diff <= good_window:
 		good_hits += 1
 		score += base_points
-		GameState.rythmscore = score 
+		GameState.rythmscore = score
 		_show_judgment("GOOD!", Color.CYAN)
 		print(GameState.rythmscore)
 
@@ -135,7 +146,44 @@ func _update_missed_notes() -> void:
 			_show_judgment("MISS", Color.RED)
 
 
+func _check_song_finished() -> void:
+	if scene_changing:
+		return
+
+	for lane_notes in notes:
+		if not lane_notes.is_empty():
+			return
+
+	scene_changing = true
+
+	if audio_player:
+		audio_player.stop()
+
+	LevelTransition.scene_to_load = next_scene
+	LevelTransition._load_new_scene()
+
+
+func _update_water_queen(delta: float) -> void:
+	if not is_instance_valid(water_queen):
+		return
+
+	if combo > 3:
+		rotation_time += delta * water_queen_rotation_speed
+
+		var rotation_amount = min(combo * 2.0, 25.0)
+
+		water_queen.rotation = water_queen_original_rotation + deg_to_rad(
+			sin(rotation_time) * rotation_amount
+		)
+	else:
+		water_queen.rotation = water_queen_original_rotation
+		rotation_time = 0.0
+
+
 func _process(delta: float) -> void:
+	if scene_changing:
+		return
+
 	if not game_started:
 		countdown -= delta
 
@@ -146,6 +194,7 @@ func _process(delta: float) -> void:
 			if audio_player and audio_player.stream:
 				audio_player.play()
 
+		_update_water_queen(delta)
 		queue_redraw()
 		return
 
@@ -156,6 +205,9 @@ func _process(delta: float) -> void:
 		song_beat += delta * (bpm / 60.0)
 
 	_update_missed_notes()
+	_update_water_queen(delta)
+
+	_check_song_finished()
 
 	judgment_timer = maxf(0.0, judgment_timer - delta)
 

@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://b2i2tnabryb7w" path="res://individual_arrows/gray_right.png" id="5_s8mtk"]
 [ext_resource type="Texture2D" uid="uid://cjhdvxnat0no3" path="res://individual_arrows/gray_up.png" id="6_r57i4"]
 [ext_resource type="Texture2D" uid="uid://b80cqbwk84ojf" path="res://individual_arrows/gray_down.png" id="7_q67hx"]
+[ext_resource type="Texture2D" uid="uid://ctbahvrkkax1j" path="res://aseprite/waterqueen.png" id="8_s8mtk"]
 
 [node name="rythm game" type="Node2D" unique_id=1028846655]
 script = ExtResource("1_s0d2m")
@@ -30,3 +31,8 @@ texture = ExtResource("6_r57i4")
 [node name="GrayDown" type="Sprite2D" parent="." unique_id=952109299]
 position = Vector2(331, 602)
 texture = ExtResource("7_q67hx")
+
+[node name="Waterqueen" type="Sprite2D" parent="." unique_id=882553496]
+position = Vector2(905, 315)
+scale = Vector2(8, 8)
+texture = ExtResource("8_s8mtk")

@@ -1,0 +1,6 @@
+~ start
+Game: Would you like to enter the water temple?
+- Yes
+	$> LevelTransition.change_scene_to("res://Scenes/inthewatertemple.tscn") 
+- No
+=> END

@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://cv40elie3ghhi"
+path="res://.godot/imported/enterwatertemple.dialogue-200c7b5b0d94bce64dabb9f9dedc5e00.tres"
+
+[deps]
+
+source_file="res://dialogue/enterwatertemple.dialogue"
+dest_files=["res://.godot/imported/enterwatertemple.dialogue-200c7b5b0d94bce64dabb9f9dedc5e00.tres"]
+
+[params]
+
+defaults=true

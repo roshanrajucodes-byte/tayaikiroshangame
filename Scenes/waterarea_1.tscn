@@ -1,11 +1,13 @@
 [gd_scene format=4 uid="uid://dpq586gne2rjy"]
 
-[ext_resource type="Texture2D" uid="uid://d0hng0g34ux8q" path="res://aseprite/watertilemap.png" id="1_dkbgv"]
+[ext_resource type="Texture2D" uid="uid://csgmuu8tgdwh8" path="res://aseprite/watertilemap.png" id="1_dkbgv"]
 [ext_resource type="Texture2D" uid="uid://djsqroo8mw60r" path="res://aseprite/water.png" id="2_p73td"]
 [ext_resource type="PackedScene" uid="uid://dw5i6vfk0cypn" path="res://Scenes/taya.tscn" id="3_nvbj0"]
 [ext_resource type="Script" uid="uid://c7lgta4lpyi5r" path="res://Scenes/watermoving.gd" id="3_wljcv"]
 [ext_resource type="Texture2D" uid="uid://dtknb85v03q2r" path="res://aseprite/watercastle.png" id="5_je8j0"]
 [ext_resource type="Script" uid="uid://218epanu1oo7" path="res://Scenes/zoomout.gd" id="6_8pexy"]
+[ext_resource type="Script" uid="uid://f7cke80q4e7c" path="res://Scenes/castleinsideteleport.gd" id="6_868fy"]
+[ext_resource type="Resource" uid="uid://cv40elie3ghhi" path="res://dialogue/enterwatertemple.dialogue" id="7_ihx73"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_p73td"]
 texture = ExtResource("1_dkbgv")
@@ -554,6 +556,8 @@ scale = Vector2(2.94, 3)
 texture = ExtResource("5_je8j0")
 
 [node name="castleinsideteleport" type="Area2D" parent="." unique_id=159772064]
+script = ExtResource("6_868fy")
+dialogue_resource = ExtResource("7_ihx73")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="castleinsideteleport" unique_id=1348287912]
 position = Vector2(1113.5, -684.5)
@@ -566,5 +570,6 @@ script = ExtResource("6_8pexy")
 position = Vector2(1123.75, -608)
 shape = SubResource("RectangleShape2D_se4d4")
 
+[connection signal="body_entered" from="castleinsideteleport" to="castleinsideteleport" method="_on_body_entered"]
 [connection signal="body_entered" from="zoomout" to="zoomout" method="_on_body_entered"]
 [connection signal="body_exited" from="zoomout" to="zoomout" method="_on_body_exited"]

@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://dyiqfy5a6p3y0"]
+
+[ext_resource type="Texture2D" uid="uid://diyorfrgokmr5" path="res://aseprite/waterqueenintemple.png" id="1_w3qci"]
+[ext_resource type="Texture2D" uid="uid://y14e4qxqto21" path="res://addons/New Piskel (2)/taya (7).png" id="2_txrln"]
+[ext_resource type="Script" uid="uid://doj2ta35f0gjh" path="res://Scenes/waterqueen.gd" id="3_txrln"]
+[ext_resource type="Resource" uid="uid://bbcam1ckdgyxq" path="res://dialogue/mermaidqueen.dialogue" id="4_tn0lr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tn0lr"]
+
+[node name="inthewatertemple" type="Node2D" unique_id=1588388663]
+
+[node name="Waterqueenintemple" type="Sprite2D" parent="." unique_id=1630488313]
+position = Vector2(570.75, 316.5)
+scale = Vector2(11.684999, 10.616666)
+texture = ExtResource("1_w3qci")
+
+[node name="Taya(7)" type="Sprite2D" parent="." unique_id=1239001028]
+position = Vector2(495.5, 466)
+scale = Vector2(4.34375, 3.8124993)
+texture = ExtResource("2_txrln")
+
+[node name="waterqueen" type="Area2D" parent="." unique_id=987251193]
+script = ExtResource("3_txrln")
+dialogue_resource = ExtResource("4_tn0lr")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="waterqueen" unique_id=1245447027]
+shape = SubResource("RectangleShape2D_tn0lr")
+
+[connection signal="body_entered" from="waterqueen" to="waterqueen" method="_on_body_entered"]
