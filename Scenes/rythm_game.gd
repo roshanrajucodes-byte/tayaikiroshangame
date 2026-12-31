@@ -6,98 +6,276 @@ extends Node2D
 @export var hit_window_beats: float = 0.25
 @export var base_points: int = 100
 
+@export var perfect_window: float = 0.05
+@export var great_window: float = 0.10
+@export var good_window: float = 0.18
+
+@export var start_delay: float = 3.0
+
 @onready var audio_player: AudioStreamPlayer2D = $AudioStreamPlayer2D
 
 var song_beat: float = 0.0
 var score: int = 0
 var combo: int = 0
+var max_combo: int = 0
 
-var notes = [
-	[14.5, 16.0, 19.5, 21.0, 28.5, 33.0, 39.0, 47.0, 53.5, 54.0, 57.0, 59.0, 59.5],
-	[10.5, 14.0, 15.0, 18.0, 19.0, 20.0, 27.5, 28.0, 29.0, 32.0, 38.0, 45.0, 46.0, 48.0, 51.0, 53.0, 54.5, 56.5, 57.5, 58.5],
-	[10.0, 11.0, 12.0, 18.5, 27.0, 30.0, 36.0, 42.0, 44.5, 45.5, 48.5, 49.5, 50.5, 51.5, 52.5, 55.0, 56.0, 58.0],
-	[8.0, 24.0, 44.0, 49.0, 50.0, 52.0]
+var total_hits: int = 0
+var perfect_hits: int = 0
+var great_hits: int = 0
+var good_hits: int = 0
+var misses: int = 0
+
+var judgment_text: String = ""
+var judgment_timer: float = 0.0
+var lane_flash: Array = [0.0, 0.0, 0.0, 0.0]
+
+var countdown: float = 0.0
+var game_started: bool = false
+
+var lane_colors: Array = [
+	Color(0.2, 0.8, 1.0),
+	Color(1.0, 0.35, 0.5),
+	Color(0.5, 1.0, 0.4),
+	Color(1.0, 0.8, 0.2)
 ]
 
+var notes = [
+	[1, 4.01, 10, 13, 16, 19.99, 24.99, 27.01, 34, 39, 50.01, 70.99, 81.99, 90.01, 101.01, 111.49, 116, 120, 125.01, 132, 139.99, 170.01, 178, 184, 188.5, 194.5, 199.01, 205.5, 214.99, 228.5, 244.51, 300, 306, 311],
+
+	[1.99, 7, 10.5, 18, 26.01, 28, 47, 52.5, 58, 65.99, 72.01, 76.49, 96.01, 103, 108, 111.99, 116.49, 151, 164.51, 185.99, 191, 202, 212, 218, 223, 234.01, 239.01, 249.99, 254.99, 263, 280.01, 289.99, 295.99],
+
+	[2.49, 15.01, 18.5, 23, 36, 41.99, 47.99, 59.99, 68, 79.01, 84.01, 92, 109.5, 114, 122.49, 127, 135.51, 143, 162, 167, 174.99, 179.99, 196, 207, 212.5, 231, 234.5, 245.01, 252, 256.01, 276, 298, 303.01, 308.51],
+
+	[9.01, 12, 15.51, 24, 26.51, 30.99, 44.01, 55.01, 74, 95.01, 100.49, 105.99, 119.01, 124.51, 156, 164.01, 188.01, 194, 203.99, 208, 220, 228.01, 231.99, 236.5, 242, 247.5, 252.5, 279.01, 287, 292, 304]
+]
+
+
 func _ready() -> void:
-	if audio_player and audio_player.stream:
-		if not audio_player.playing:
-			audio_player.play()
+	countdown = start_delay
+
 
 func _unhandled_input(event: InputEvent) -> void:
-	if event.is_action_pressed("1"):
+	if not game_started:
+		return
+
+	if event.is_action_pressed("ui_left"):
 		_handle_lane_press(0)
-	if event.is_action_pressed("2"):
+
+	elif event.is_action_pressed("ui_down"):
 		_handle_lane_press(1)
-	if event.is_action_pressed("3"):
+
+	elif event.is_action_pressed("ui_up"):
 		_handle_lane_press(2)
-	if event.is_action_pressed("4"):
+
+	elif event.is_action_pressed("ui_right"):
 		_handle_lane_press(3)
 
+
 func _handle_lane_press(lane: int) -> void:
+	lane_flash[lane] = 0.15
+
 	var lane_notes: Array = notes[lane]
+
 	if lane_notes.is_empty():
 		return
 
-	# Find the closest note in this lane within the hit window
 	var closest_index := -1
 	var closest_diff := INF
 
 	for idx in lane_notes.size():
 		var diff: float = absf(lane_notes[idx] - song_beat)
+
 		if diff <= hit_window_beats and diff < closest_diff:
 			closest_diff = diff
 			closest_index = idx
 
-	if closest_index != -1:
-		lane_notes.remove_at(closest_index)
-		combo += 1
-		score += base_points * combo
+	if closest_index == -1:
+		return
+
+	lane_notes.remove_at(closest_index)
+
+	total_hits += 1
+	combo += 1
+	max_combo = max(max_combo, combo)
+
+	if closest_diff <= perfect_window:
+		perfect_hits += 1
+		score += base_points * 3
+		GameState.rythmscore = score 
+		_show_judgment("PERFECT!", Color.GOLD)
+
+	elif closest_diff <= great_window:
+		great_hits += 1
+		score += base_points * 2
+		GameState.rythmscore = score 
+		_show_judgment("GREAT!", Color.GREEN)
+
+	elif closest_diff <= good_window:
+		good_hits += 1
+		score += base_points
+		GameState.rythmscore = score 
+		_show_judgment("GOOD!", Color.CYAN)
+		print(GameState.rythmscore)
+
+
+func _show_judgment(message: String, color: Color) -> void:
+	judgment_text = message
+	judgment_timer = 0.5
+	queue_redraw()
+
 
 func _update_missed_notes() -> void:
-	# Reset combo if a note passes beyond the hit window unhit
 	for lane_notes in notes:
 		while not lane_notes.is_empty() and (song_beat - lane_notes[0]) > hit_window_beats:
 			lane_notes.pop_front()
-			combo = 0
 
-func _process(_delta: float) -> void:
+			combo = 0
+			misses += 1
+
+			_show_judgment("MISS", Color.RED)
+
+
+func _process(delta: float) -> void:
+	if not game_started:
+		countdown -= delta
+
+		if countdown <= 0.0:
+			game_started = true
+			song_beat = 0.0
+
+			if audio_player and audio_player.stream:
+				audio_player.play()
+
+		queue_redraw()
+		return
+
 	if audio_player and audio_player.playing:
 		var playback_pos := audio_player.get_playback_position() + AudioServer.get_time_since_last_mix()
 		song_beat = (playback_pos / 60.0) * bpm
 	else:
-		# Fallback timer if no audio stream is assigned yet
-		song_beat += _delta * (bpm / 60.0)
+		song_beat += delta * (bpm / 60.0)
 
 	_update_missed_notes()
+
+	judgment_timer = maxf(0.0, judgment_timer - delta)
+
+	for i in 4:
+		lane_flash[i] = maxf(0.0, lane_flash[i] - delta)
+
 	queue_redraw()
 
+
 func _draw() -> void:
-	# Draw score and combo HUD
-	draw_string(ThemeDB.fallback_font, Vector2(24.0, 40.0), "Score: %d" % score, HORIZONTAL_ALIGNMENT_LEFT, -1, 24)
-	draw_string(ThemeDB.fallback_font, Vector2(24.0, 74.0), "Combo: %d" % combo, HORIZONTAL_ALIGNMENT_LEFT, -1, 20)
+	var font = ThemeDB.fallback_font
 
-	# Draw 5 vertical lane dividers (forming 4 lanes) and lane labels
-	for i in 5:
-		var x := 100.0 * i + 200.0
-		var start := Vector2(x, 0.0)
-		var end := Vector2(x, 720.0)
-		draw_line(start, end, Color.WHITE)
+	# Background
+	draw_rect(Rect2(200, 0, 400, 720), Color(0.06, 0.07, 0.12))
 
-		if i < 4:
-			var label_pos := Vector2(100.0 * (i + 0.5) + 200.0, judge_y + 30.0)
-			draw_string(ThemeDB.fallback_font, label_pos, str(i + 1), HORIZONTAL_ALIGNMENT_CENTER)
+	# Lanes
+	for i in 4:
+		var x := 200.0 + i * 100.0
+		var lane_color: Color = lane_colors[i]
 
-	# Draw judgment line
-	var judge_start := Vector2(200.0, judge_y)
-	var judge_end := Vector2(100.0 * 4.0 + 200.0, judge_y)
-	draw_line(judge_start, judge_end, Color.WHITE)
+		draw_rect(
+			Rect2(x, 0, 100, 720),
+			Color(lane_color.r, lane_color.g, lane_color.b, 0.05)
+		)
 
-	# Draw notes moving down toward judge_y
+		if lane_flash[i] > 0.0:
+			draw_rect(
+				Rect2(x, 0, 100, 720),
+				Color(lane_color.r, lane_color.g, lane_color.b, lane_flash[i] * 1.5)
+			)
+
+		draw_line(
+			Vector2(x, 0),
+			Vector2(x, 720),
+			Color(0.4, 0.4, 0.5),
+			2.0
+		)
+
+	draw_line(Vector2(600, 0), Vector2(600, 720), Color(0.4, 0.4, 0.5), 2.0)
+
+	# Judgment line
+	draw_line(
+		Vector2(200, judge_y),
+		Vector2(600, judge_y),
+		Color.WHITE,
+		4.0
+	)
+
+	# Notes
 	for i in 4:
 		for note_beat in notes[i]:
 			var y: float = judge_y + pixels_per_beat * (song_beat - note_beat)
-			if y >= -20.0 and y <= 740.0:
-				var start := Vector2(100.0 * i + 200.0, y)
-				var end := Vector2(100.0 * (i + 1.0) + 200.0, y)
-				draw_line(start, end, Color.WHITE, 4.0)
+
+			if y >= -30.0 and y <= 750.0:
+				var x := 200.0 + i * 100.0
+				var rect := Rect2(x + 10, y - 9, 80, 18)
+
+				draw_rect(rect, lane_colors[i], true)
+				draw_rect(rect, Color.WHITE, false, 2.0)
+
+	# HUD
+	draw_string(font, Vector2(25, 45), "SCORE: %d" % score, HORIZONTAL_ALIGNMENT_LEFT, -1, 25)
+	draw_string(font, Vector2(25, 80), "COMBO: %d" % combo, HORIZONTAL_ALIGNMENT_LEFT, -1, 22)
+	draw_string(font, Vector2(25, 115), "MAX COMBO: %d" % max_combo, HORIZONTAL_ALIGNMENT_LEFT, -1, 18)
+
+	var accuracy := 0.0
+
+	if total_hits + misses > 0:
+		accuracy = float(perfect_hits * 100 + great_hits * 80 + good_hits * 50) / float(total_hits + misses)
+
+	draw_string(font, Vector2(25, 150), "ACCURACY: %.1f%%" % accuracy, HORIZONTAL_ALIGNMENT_LEFT, -1, 18)
+
+	# Countdown
+	if not game_started:
+		draw_string(
+			font,
+			Vector2(400, 350),
+			str(ceili(countdown)),
+			HORIZONTAL_ALIGNMENT_CENTER,
+			-1,
+			60,
+			Color.WHITE
+		)
+
+	# Judgment text
+	if judgment_timer > 0.0:
+		var color := Color.WHITE
+
+		match judgment_text:
+			"PERFECT!":
+				color = Color.GOLD
+			"GREAT!":
+				color = Color.GREEN
+			"GOOD!":
+				color = Color.CYAN
+			"MISS":
+				color = Color.RED
+
+		draw_string(
+			font,
+			Vector2(400, 560),
+			judgment_text,
+			HORIZONTAL_ALIGNMENT_CENTER,
+			-1,
+			32,
+			color
+		)
+
+	# Key labels
+	var key_labels = ["←", "↓", "↑", "→"]
+
+	for i in 4:
+		var label_x := 200.0 + i * 100.0 + 50.0
+
+		draw_string(
+			font,
+			Vector2(label_x, 680),
+			key_labels[i],
+			HORIZONTAL_ALIGNMENT_CENTER,
+			-1,
+			25,
+			lane_colors[i]
+		)

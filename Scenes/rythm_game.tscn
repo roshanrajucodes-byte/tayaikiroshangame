@@ -1,12 +1,32 @@
 [gd_scene format=3 uid="uid://cdfws27qq37th"]
 
-[ext_resource type="AudioStream" uid="uid://mrlybvts8i0a" path="res://Audio/Yann Tiersen - La valse d'Amélie.mp3" id="1_d76v3"]
 [ext_resource type="Script" uid="uid://cj82oh0vs8ybv" path="res://Scenes/rythm_game.gd" id="1_s0d2m"]
 [ext_resource type="Script" uid="uid://ce1dev4c0urm0" path="res://Scenes/conductor.gd" id="2_s0d2m"]
+[ext_resource type="AudioStream" uid="uid://cys8um5okp0k1" path="res://Audio/topsecretmusicnetwork-operatic-glitter-trap-beat-magic-115-bpm-135489.mp3" id="2_tcqcg"]
+[ext_resource type="Texture2D" uid="uid://d1mgiw6uj14u5" path="res://individual_arrows/gray_left.png" id="4_sl7fm"]
+[ext_resource type="Texture2D" uid="uid://b2i2tnabryb7w" path="res://individual_arrows/gray_right.png" id="5_s8mtk"]
+[ext_resource type="Texture2D" uid="uid://cjhdvxnat0no3" path="res://individual_arrows/gray_up.png" id="6_r57i4"]
+[ext_resource type="Texture2D" uid="uid://b80cqbwk84ojf" path="res://individual_arrows/gray_down.png" id="7_q67hx"]
 
 [node name="rythm game" type="Node2D" unique_id=1028846655]
 script = ExtResource("1_s0d2m")
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=2127400672]
-stream = ExtResource("1_d76v3")
+stream = ExtResource("2_tcqcg")
 script = ExtResource("2_s0d2m")
+
+[node name="GrayLeft" type="Sprite2D" parent="." unique_id=979331921]
+position = Vector2(221, 602)
+texture = ExtResource("4_sl7fm")
+
+[node name="GrayRight" type="Sprite2D" parent="." unique_id=1883977394]
+position = Vector2(558, 607)
+texture = ExtResource("5_s8mtk")
+
+[node name="GrayUp" type="Sprite2D" parent="." unique_id=1769725361]
+position = Vector2(445, 603)
+texture = ExtResource("6_r57i4")
+
+[node name="GrayDown" type="Sprite2D" parent="." unique_id=952109299]
+position = Vector2(331, 601)
+texture = ExtResource("7_q67hx")

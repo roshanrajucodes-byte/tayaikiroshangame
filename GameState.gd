@@ -17,3 +17,4 @@ var flappy_bird_complete = false
 var start_flappy_bird_complete
 var sliderminigame
 var wackamole
+var rythmscore = 0

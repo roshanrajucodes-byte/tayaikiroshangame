@@ -1,6 +1,6 @@
 extends AudioStreamPlayer2D
 
-@export var bpm = 98
+@export var bpm = 115
 var beat := 0.0
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:

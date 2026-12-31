@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://bbcam1ckdgyxq"
+path="res://.godot/imported/mermaidqueen.dialogue-6cbbdebc68e4ced1c4017e240ba40646.tres"
+
+[deps]
+
+source_file="res://dialogue/mermaidqueen.dialogue"
+dest_files=["res://.godot/imported/mermaidqueen.dialogue-6cbbdebc68e4ced1c4017e240ba40646.tres"]
+
+[params]
+
+defaults=true
