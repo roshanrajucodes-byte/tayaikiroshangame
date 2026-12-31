@@ -42,3 +42,7 @@ func _animate_random_slide() -> void:
 	tween.set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
 	tween.tween_property(self, "position", target_pos, duration)
 	tween.tween_callback(_animate_random_slide)
+
+
+func _on_zoomout_body_entered(body: Node2D) -> void:
+	pass # Replace with function body.
