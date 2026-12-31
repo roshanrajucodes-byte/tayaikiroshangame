@@ -20,13 +20,13 @@ position = Vector2(221, 602)
 texture = ExtResource("4_sl7fm")
 
 [node name="GrayRight" type="Sprite2D" parent="." unique_id=1883977394]
-position = Vector2(558, 607)
+position = Vector2(558, 602)
 texture = ExtResource("5_s8mtk")
 
 [node name="GrayUp" type="Sprite2D" parent="." unique_id=1769725361]
-position = Vector2(445, 603)
+position = Vector2(445, 602)
 texture = ExtResource("6_r57i4")
 
 [node name="GrayDown" type="Sprite2D" parent="." unique_id=952109299]
-position = Vector2(331, 601)
+position = Vector2(331, 602)
 texture = ExtResource("7_q67hx")
