@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bh6mm8fqmsq2f"]
+
+[ext_resource type="PackedScene" uid="uid://bk55uulig2w1v" path="res://Scenes/move_arrow_left.tscn" id="1_e7a0b"]
+
+[node name="Rythemgame" type="Node2D" unique_id=467109641]
+
+[node name="Move_ArrowLeft" parent="." unique_id=1604102949 instance=ExtResource("1_e7a0b")]
+position = Vector2(419, 590)

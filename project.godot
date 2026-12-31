@@ -20,6 +20,7 @@ config/icon="res://Scenes/icon.svg"
 DialogueManager="*uid://c3rodes2l3gxb"
 GameState="*uid://vj8j6k0kpnu0"
 LevelTransition="*uid://bilki8em8lt7g"
+Global="*uid://3l2gtvwb1dul"
 
 [dialogue_manager]
 
