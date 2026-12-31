@@ -10,7 +10,7 @@
 [node name="inthewatertemple" type="Node2D" unique_id=1588388663]
 
 [node name="Waterqueenintemple" type="Sprite2D" parent="." unique_id=1630488313]
-position = Vector2(570.75, 316.5)
+position = Vector2(567.75, 316.5)
 scale = Vector2(11.684999, 10.616666)
 texture = ExtResource("1_w3qci")
 
