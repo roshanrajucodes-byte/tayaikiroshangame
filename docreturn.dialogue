@@ -1,0 +1,7 @@
+~ start
+Game: Would you like to return to the Dock?
+ - Yes
+	$> GameState.spawn_at_doc_exit = true
+	$> LevelTransition.change_scene_to("res://Scenes/Chapter2_the_start.tscn")
+- No
+=> END

@@ -20,3 +20,12 @@ func _on_body_entered(body: Node2D) -> void:
 
 		if arrow:
 			arrow.hide_arrow()
+
+	if GameState.spawn_at_doc_exit:
+		var player = get_tree().current_scene.find_child("taya", true, false)
+		var spawn = get_tree().current_scene.find_child("DocExitSpawn", true, false)
+
+		if player and spawn:
+			player.global_position = spawn.global_position
+
+		GameState.spawn_at_doc_exit = false

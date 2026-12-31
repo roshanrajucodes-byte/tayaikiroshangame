@@ -20,3 +20,5 @@ var wackamole
 var waterqueen
 var rythmscore = 0
 var winrythmscore = false
+var spawn_at_castle_exit: bool = false
+var spawn_at_doc_exit: bool = false

@@ -15,7 +15,7 @@ extends Node2D
 @export var water_queen_rotation_amount: float = 5.0
 @export var water_queen_rotation_speed: float = 3.0
 
-@export var next_scene: String = "res://game.tscn"
+@export var next_scene: String = "res://Scenes/inthewatertemple.tscn"
 
 @onready var audio_player: AudioStreamPlayer2D = $AudioStreamPlayer2D
 @onready var water_queen: Sprite2D = $Waterqueen
@@ -61,6 +61,7 @@ var notes = [
 
 
 func _ready() -> void:
+	GameState.rythmscore = 0
 	countdown = start_delay
 	water_queen_original_rotation = water_queen.rotation
 

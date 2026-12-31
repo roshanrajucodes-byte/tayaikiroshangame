@@ -1,53 +1,65 @@
 ~ start
-if GameState.waterqueen == false:
+
+if not GameState.waterqueen:
 	$> GameState.waterqueen = true
+
 	Queen Tail: WELCOME WELCOME fellow traveler
-	Queen Tail:  Welcome to the bottom of the ocean
-	Queen Tail:  I am Queen tail 
-	Queen Tail:  Why would a cat travel alone into water its most feared liquid?
+	Queen Tail: Welcome to the bottom of the ocean
+	Queen Tail: I am Queen Tail
+	Queen Tail: Why would a cat travel alone into water its most feared liquid?
+
 	- Exploring
-		Queen Tail:  OUT HERE?
-		Queen Tail:  I know ur here looking for something cat
-		Queen Tail:  You may or may not know what your looking for but I do
-		Queen Tail: See the whole area saw that stunt taiyaki pulled for you it was quite romantic
-		Queen Tail:  I dont see why you dont take him on a date
-		Queen Tail:  But to even get to him you must cross the river you have gone the opposite way
-		Queen Tail:  Also I posses one of the magic items in freeing your partner
-		Queen Tail:  BUT im not going to give it away so easily your going to have to sing for it
-		Queen Tail:  Do you accept
+		Queen Tail: OUT HERE?
+		Queen Tail: I know ur here looking for something cat
+		Queen Tail: You may or may not know what you're looking for but I do
+		Queen Tail: See the whole area saw that stunt Taiyaki pulled for you it was quite romantic
+		Queen Tail: I don't see why you don't take him on a date
+		Queen Tail: But to even get to him you must cross the river. You have gone the opposite way
+		Queen Tail: Also I possess one of the magic items needed to free your partner
+		Queen Tail: BUT I'm not going to give it away so easily. You're going to have to sing for it
+		Queen Tail: Do you accept?
+
 		- Yes
-			Queen Tail:  Use arrow keys to time when the bar reaches the bottom
-			Queen Tail:  Score 15000 points and its yours
-			$>  LevelTransition.change_scene_to("res://Scenes/rythm_game.tscn")
+			Queen Tail: Use arrow keys to time when the bar reaches the bottom
+			Queen Tail: Score 15000 points and it's yours
+			$> LevelTransition.change_scene_to("res://Scenes/rythm_game.tscn")
 
 	- Looking for something
-		Queen Tail:  You may or may not know what your looking for but I do
-		Queen Tail:  You may or may not know what your looking for but I do
-		Queen Tail: See the whole area saw that stunt taiyaki pulled for you it was quite romantic
-		Queen Tail:  I dont see why you dont take him on a date
-		Queen Tail:  But to even get to him you must cross the river you have gone the opposite way
-		Queen Tail:  Also I posses one of the magic items in freeing your partner
-		Queen Tail:  BUT im not going to give it away so easily your going to have to sing for it
-		Queen Tail:  Do you accept
+		Queen Tail: You may or may not know what you're looking for but I do
+		Queen Tail: See the whole area saw that stunt Taiyaki pulled for you it was quite romantic
+		Queen Tail: I don't see why you don't take him on a date
+		Queen Tail: But to even get to him you must cross the river. You have gone the opposite way
+		Queen Tail: Also I possess one of the magic items needed to free your partner
+		Queen Tail: BUT I'm not going to give it away so easily. You're going to have to sing for it
+		Queen Tail: Do you accept?
+
 		- Yes
-			Queen Tail:  Use arrow keys to time when the bar reaches the bottom
-			Queen Tail:  Score 15000 points and its yours
-			$>  LevelTransition.change_scene_to("res://Scenes/rythm_game.tscn")
-elif GameState.waterqueen:
-	if GameState.rythmscore>=15000:
+			Queen Tail: Use arrow keys to time when the bar reaches the bottom
+			Queen Tail: Score 15000 points and it's yours
+			$> LevelTransition.change_scene_to("res://Scenes/rythm_game.tscn")
+
+else:
+	if GameState.rythmscore >= 15000:
 		$> GameState.winrythmscore = true
 
-elif  GameState.waterqueen == true and not GameState.winrythmscore:
-	Queen Tail: so you have failed very well would you like to 
-	- try again
-	$> LevelTransition.change_scene_to("res://Scenes/rythm_game.tscn")
-	- will come back later
-	$> LevelTransition.change_scene_to("res://Scenes/waterarea_1.tscn")
-elif GameState.waterqueen == true and GameState.winrythmscore:
-	Queen Tail: Very good 
-	Queen Tail:  I hope all goes well with you and that boy
-	Queen Tail:  Here take this
-	Queen Tail:  Its a magic star it is one of the few items that you need
-	Queen Tail:  Hope all goes well for you 
-	$> LevelTransition.change_scene_to("res://Scenes/waterarea_1.tscn")
+	if not GameState.winrythmscore:
+		Queen Tail: So you have failed. Very well, would you like to try again?
+
+		- Try again
+			$> LevelTransition.change_scene_to("res://Scenes/rythm_game.tscn")
+
+		- Will come back later
+			$> GameState.spawn_at_castle_exit = true
+			$> LevelTransition.change_scene_to("res://Scenes/waterarea_1.tscn")
+
+	else:
+		Queen Tail: Very good!
+		Queen Tail: I hope all goes well with you and that boy
+		Queen Tail: Here, take this
+		Queen Tail: It's a magic star. It is one of the few items that you need
+		Queen Tail: Hope all goes well for you
+
+		$> GameState.spawn_at_castle_exit = true
+		$> LevelTransition.change_scene_to("res://Scenes/waterarea_1.tscn")
+
 => END

@@ -4,5 +4,5 @@ Game: Would you like to take a leap of fate?
 	Game: works
 	#$>  LevelTransition.change_scene_to()
 - no
-	Game:  test
+
 => END

@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://c8ea3d0pqo5ov"
+path="res://.godot/imported/docreturn.dialogue-b96500650c1c06ffaa570f098ef8d454.tres"
+
+[deps]
+
+source_file="res://docreturn.dialogue"
+dest_files=["res://.godot/imported/docreturn.dialogue-b96500650c1c06ffaa570f098ef8d454.tres"]
+
+[params]
+
+defaults=true
