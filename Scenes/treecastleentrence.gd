@@ -8,6 +8,14 @@ var player_in_range: bool = false
 func _ready() -> void:
 	print("1. Area2D is ready! Monitoring: ", monitoring)
 	print("2. Dialogue resource assigned: ", dialogue_resource)
+	if GameState.spawn_at_wood_castle:
+		var player = get_tree().current_scene.find_child("taya", true, false)
+		var spawn = get_tree().current_scene.find_child("CastleExitSpawn", true, false)
+
+		if player and spawn:
+			player.global_position = spawn.global_position
+
+		GameState.spawn_at_castle_exit = false
 
 func _on_body_entered(body: Node2D) -> void:
 	if body.name == "taya":
@@ -22,3 +30,4 @@ func _on_body_entered(body: Node2D) -> void:
 
 		if arrow:
 			arrow.hide_arrow()
+			

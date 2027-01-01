@@ -255,7 +255,7 @@ click={
 
 [internationalization]
 
-locale/translations_pot_files=PackedStringArray("res://dialogue/glep.dialogue", "res://dialogue/Taya.dialogue", "res://dialogue/garry.dialogue", "res://dialogue/grill.dialogue", "res://dialogue/Dreamdimension.dialogue", "res://dialogue/THEFINAL.dialogue", "res://dialogue/sign 1.dialogue", "res://dialogue/leapoffate.dialogue", "res://dialogue/mermaidqueen.dialogue", "res://dialogue/enterwatertemple.dialogue", "res://docreturn.dialogue", "res://dialogue/enterwoodcastle.dialogue")
+locale/translations_pot_files=PackedStringArray("res://dialogue/glep.dialogue", "res://dialogue/Taya.dialogue", "res://dialogue/garry.dialogue", "res://dialogue/grill.dialogue", "res://dialogue/Dreamdimension.dialogue", "res://dialogue/THEFINAL.dialogue", "res://dialogue/sign 1.dialogue", "res://dialogue/leapoffate.dialogue", "res://dialogue/mermaidqueen.dialogue", "res://dialogue/enterwatertemple.dialogue", "res://docreturn.dialogue", "res://dialogue/enterwoodcastle.dialogue", "res://dialogue/woodking.dialogue")
 
 [physics]
 

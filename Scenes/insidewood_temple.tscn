@@ -2,15 +2,31 @@
 
 [ext_resource type="Texture2D" uid="uid://baxh17xplcgap" path="res://aseprite/insidetreecastle.png" id="1_jp2xe"]
 [ext_resource type="Texture2D" uid="uid://y14e4qxqto21" path="res://addons/New Piskel (2)/taya (7).png" id="2_g2jl7"]
+[ext_resource type="Script" uid="uid://cvgdfr5hx4uqf" path="res://Scenes/insidewoodtemple.gd" id="3_g2jl7"]
+[ext_resource type="Resource" uid="uid://bmrw1idauw85y" path="res://dialogue/woodking.dialogue" id="4_toc3b"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_toc3b"]
+size = Vector2(1210, 651)
 
 [node name="InsidewoodTemple" type="Node2D" unique_id=2072030607]
 
 [node name="Insidetreecastle" type="Sprite2D" parent="." unique_id=1332058334]
-position = Vector2(577.5, 322.49997)
-scale = Vector2(11.509999, 12.9)
+position = Vector2(569.75, 316.25003)
+scale = Vector2(11.645, 12.91)
 texture = ExtResource("1_jp2xe")
 
 [node name="Taya(7)" type="Sprite2D" parent="." unique_id=925196009]
-position = Vector2(652.00006, 567.99994)
+position = Vector2(635.00006, 536)
 scale = Vector2(3.59375, 3.5937505)
 texture = ExtResource("2_g2jl7")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1032916482]
+visible = false
+script = ExtResource("3_g2jl7")
+dialogue_resource = ExtResource("4_toc3b")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1252705637]
+position = Vector2(596, 236)
+shape = SubResource("RectangleShape2D_toc3b")
+
+[connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]

@@ -1,3 +1,4 @@
+
 extends Node2D
 
 @export var bpm: float = 120.0
@@ -24,6 +25,8 @@ var water_queen_original_rotation: float
 var rotation_time: float = 0.0
 
 var song_beat: float = 0.0
+var song_time: float = 0.0
+
 var score: int = 0
 var combo: int = 0
 var max_combo: int = 0
@@ -61,9 +64,49 @@ var notes = [
 
 
 func _ready() -> void:
+	process_mode = Node.PROCESS_MODE_ALWAYS
+
+	# Reset score
 	GameState.rythmscore = 0
+
+	score = 0
+	combo = 0
+	max_combo = 0
+
+	# Reset song clock
+	song_beat = 0.0
+	song_time = 0.0
+
+	# Reset statistics
+	total_hits = 0
+	perfect_hits = 0
+	great_hits = 0
+	good_hits = 0
+	misses = 0
+
+	# Reset visual effects
+	judgment_text = ""
+	judgment_timer = 0.0
+	lane_flash = [0.0, 0.0, 0.0, 0.0]
+
+	rotation_time = 0.0
+
+	# Reset countdown
 	countdown = start_delay
-	water_queen_original_rotation = water_queen.rotation
+	game_started = false
+	scene_changing = false
+
+	# Stop audio
+	if audio_player:
+		audio_player.stop()
+
+	# Reset Water Queen
+	if is_instance_valid(water_queen):
+		water_queen_original_rotation = water_queen.rotation
+
+	print("RHYTHM GAME READY")
+	print("Song beat: ", song_beat)
+	print("Countdown: ", countdown)
 
 
 func _unhandled_input(event: InputEvent) -> void:
@@ -113,21 +156,19 @@ func _handle_lane_press(lane: int) -> void:
 	if closest_diff <= perfect_window:
 		perfect_hits += 1
 		score += base_points * 3
-		GameState.rythmscore = score
 		_show_judgment("PERFECT!", Color.GOLD)
 
 	elif closest_diff <= great_window:
 		great_hits += 1
 		score += base_points * 2
-		GameState.rythmscore = score
 		_show_judgment("GREAT!", Color.GREEN)
 
 	elif closest_diff <= good_window:
 		good_hits += 1
 		score += base_points
-		GameState.rythmscore = score
 		_show_judgment("GOOD!", Color.CYAN)
-		print(GameState.rythmscore)
+
+	GameState.rythmscore = score
 
 
 func _show_judgment(message: String, color: Color) -> void:
@@ -160,8 +201,7 @@ func _check_song_finished() -> void:
 	if audio_player:
 		audio_player.stop()
 
-	LevelTransition.scene_to_load = next_scene
-	LevelTransition._load_new_scene()
+	LevelTransition.change_scene_to(next_scene)
 
 
 func _update_water_queen(delta: float) -> void:
@@ -185,25 +225,30 @@ func _process(delta: float) -> void:
 	if scene_changing:
 		return
 
+	# Countdown
 	if not game_started:
 		countdown -= delta
 
 		if countdown <= 0.0:
+			countdown = 0.0
 			game_started = true
+
+			song_time = 0.0
 			song_beat = 0.0
 
 			if audio_player and audio_player.stream:
-				audio_player.play()
+				audio_player.stop()
+				audio_player.play(0.0)
+
+			print("SONG STARTED AT BEAT ZERO")
 
 		_update_water_queen(delta)
 		queue_redraw()
 		return
 
-	if audio_player and audio_player.playing:
-		var playback_pos := audio_player.get_playback_position() + AudioServer.get_time_since_last_mix()
-		song_beat = (playback_pos / 60.0) * bpm
-	else:
-		song_beat += delta * (bpm / 60.0)
+	# Game-controlled song clock
+	song_time += delta
+	song_beat = (song_time / 60.0) * bpm
 
 	_update_missed_notes()
 	_update_water_queen(delta)

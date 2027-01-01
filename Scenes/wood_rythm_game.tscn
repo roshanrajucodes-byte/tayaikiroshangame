@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://bxspwgtuyciko"]
+
+[ext_resource type="Script" uid="uid://datxa17iekmok" path="res://wood_rythm_game.gd" id="1_quo5x"]
+[ext_resource type="AudioStream" uid="uid://x83taolhme1e" path="res://Audio/os_music-amazon-tribal-drums-royalty-free-music-482345.mp3" id="2_quo5x"]
+[ext_resource type="Texture2D" uid="uid://d1mgiw6uj14u5" path="res://individual_arrows/gray_left.png" id="3_mvku6"]
+[ext_resource type="Texture2D" uid="uid://b2i2tnabryb7w" path="res://individual_arrows/gray_right.png" id="4_jghhh"]
+[ext_resource type="Texture2D" uid="uid://cjhdvxnat0no3" path="res://individual_arrows/gray_up.png" id="5_dew65"]
+[ext_resource type="Texture2D" uid="uid://b80cqbwk84ojf" path="res://individual_arrows/gray_down.png" id="6_e2ts8"]
+[ext_resource type="Texture2D" uid="uid://0qge7m1emkrx" path="res://aseprite/treeking.png" id="7_quo5x"]
+
+[node name="wood rythm game" type="Node2D" unique_id=1028846655]
+script = ExtResource("1_quo5x")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=2127400672]
+stream = ExtResource("2_quo5x")
+
+[node name="GrayLeft" type="Sprite2D" parent="." unique_id=979331921]
+position = Vector2(221, 602)
+texture = ExtResource("3_mvku6")
+
+[node name="GrayRight" type="Sprite2D" parent="." unique_id=1883977394]
+position = Vector2(558, 602)
+texture = ExtResource("4_jghhh")
+
+[node name="GrayUp" type="Sprite2D" parent="." unique_id=1769725361]
+position = Vector2(445, 602)
+texture = ExtResource("5_dew65")
+
+[node name="GrayDown" type="Sprite2D" parent="." unique_id=952109299]
+position = Vector2(331, 602)
+texture = ExtResource("6_e2ts8")
+
+[node name="Treeking" type="Sprite2D" parent="." unique_id=1233887821]
+position = Vector2(945.12506, 341)
+scale = Vector2(8.869995, 8.68)
+texture = ExtResource("7_quo5x")

@@ -1,0 +1,40 @@
+~ start
+if not GameState.woodking:
+	$> GameState.woodking = true
+	King Oak: WELCOME taya
+	King Oak:  If you havent already i suggest you start your quest with
+	King Oak:  Queen Tail at the bottom of the lake as my challenge is EXTREAMLY Difficult
+	King Oak:  Would you like to take on my quest?
+	- Yes
+		Ok Good luck use arrow keys
+		Score 15000 and the star is yours
+		$> LevelTransition.change_scene_to("res://Scenes/wood_rythm_game.tscn")
+	- No I will come back later
+		 Sure come back anytime
+		$> GameState.spawn_at_wood_castle= true
+		$> LevelTransition.change_scene_to("res://Scenes/Chapter2_the_start.tscn")
+elif not GameState.winwoodkingwin:
+	if GameState.woodrythmscore >= 15000:
+		$> GameState.winwoodkingwin = true
+
+	if not GameState.woodkingwin:
+		King Oak: : You failed would  you like to try again
+
+		- Try again
+			$> LevelTransition.change_scene_to("res://Scenes/wood_rythm_game.tscn")
+
+		- Will come back later
+			$> GameState.spawn_at_wood_castle= true
+			$> LevelTransition.change_scene_to("res://Scenes/Chapter2_the_start.tscn")
+
+	elif GameState.winwoodkingwin
+		King Oak:  Good Good
+		King Oak:  You have passed my challenge
+		King Oak:  Here take this star
+		King Oak:  Good Luck on your quest Taya 
+		King Oak:  I hope all goes well and Taiyaki gets well
+		King Oak:  I want to see him again
+		$> GameState.spawn_at_wood_castle = true
+		$> LevelTransition.change_scene_to("res://Scenes/Chapter2_the_start.tscn")
+
+=> END

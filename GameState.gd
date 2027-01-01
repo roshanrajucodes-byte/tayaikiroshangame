@@ -22,3 +22,7 @@ var rythmscore = 0
 var winrythmscore = false
 var spawn_at_castle_exit: bool = false
 var spawn_at_doc_exit: bool = false
+var woodrythmscore = 0
+var woodking = false
+var winwoodkingwin = false
+var spawn_at_wood_castle = false

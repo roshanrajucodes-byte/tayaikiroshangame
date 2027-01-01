@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://bmrw1idauw85y"
+path="res://.godot/imported/woodking.dialogue-7c21769193511961ceab978ad947ae0f.tres"
+
+[deps]
+
+source_file="res://dialogue/woodking.dialogue"
+dest_files=["res://.godot/imported/woodking.dialogue-7c21769193511961ceab978ad947ae0f.tres"]
+
+[params]
+
+defaults=true
