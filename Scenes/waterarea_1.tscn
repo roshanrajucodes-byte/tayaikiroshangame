@@ -25,6 +25,7 @@ texture = ExtResource("1_dkbgv")
 4:9/0 = 0
 
 [sub_resource type="TileSet" id="TileSet_w63p3"]
+tile_size = Vector2i(16, 15)
 sources/0 = SubResource("TileSetAtlasSource_p73td")
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_nvbj0"]
@@ -585,7 +586,6 @@ scale = Vector2(2.94, 3)
 texture = ExtResource("5_je8j0")
 
 [node name="castleinsideteleport" type="Area2D" parent="." unique_id=159772064]
-visible = false
 script = ExtResource("6_868fy")
 dialogue_resource = ExtResource("7_ihx73")
 
@@ -594,7 +594,6 @@ position = Vector2(1113.5, -684.5)
 shape = SubResource("RectangleShape2D_8txbo")
 
 [node name="zoomout" type="Area2D" parent="." unique_id=1575688958]
-visible = false
 script = ExtResource("6_8pexy")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="zoomout" unique_id=1345082357]
@@ -602,7 +601,6 @@ position = Vector2(1123.75, -608)
 shape = SubResource("RectangleShape2D_se4d4")
 
 [node name="CastleExitSpawn" type="Area2D" parent="." unique_id=418399746]
-visible = false
 position = Vector2(1087, -628)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CastleExitSpawn" unique_id=240697278]
@@ -610,7 +608,6 @@ position = Vector2(-16, 3)
 shape = SubResource("RectangleShape2D_d75ft")
 
 [node name="Returntosurface" type="Area2D" parent="." unique_id=584382790]
-visible = false
 script = ExtResource("9_ihx73")
 dialogue_resource = ExtResource("10_s3pn0")
 

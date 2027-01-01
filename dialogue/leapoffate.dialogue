@@ -1,8 +1,8 @@
 ~ start
 Game: Would you like to take a leap of fate?
 - yes
-	Game: works
-	#$>  LevelTransition.change_scene_to()
+	
+	$>  LevelTransition.change_scene_to("res://Scenes/waterarea_1.tscn")
 - no
 
 => END

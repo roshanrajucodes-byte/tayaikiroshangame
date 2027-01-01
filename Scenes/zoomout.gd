@@ -5,17 +5,15 @@ var player_in_range: bool = false
 @export var zoomed_out_value := Vector2(0.9, 0.9)
 @export var zoomed_in_value := Vector2(9.0, 9.0)
 @export var zoom_duration: float = 0.5
-@onready var texture_rect: TextureRect = $"../CanvasLayer/TextureRect"
 
 
 var _zoom_tween: Tween
 
 
 func _on_body_entered(body: Node2D) -> void:
-	if body == taya or body.name == "taya":
+	if body.name == "taya":
 		player_in_range = true
 		var cam := _get_player_camera(body)
-		texture_rect.hide()
 		if cam:
 			_tween_zoom(cam, zoomed_out_value)
 
@@ -48,6 +46,5 @@ func _on_body_exited(body: Node2D) -> void:
 	if body == taya or body.name == "taya":
 		player_in_range = false
 		var cam := _get_player_camera(body)
-		texture_rect.show()
 		if cam:
 			_tween_zoom(cam, zoomed_in_value)

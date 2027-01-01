@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://bhpep5gqh7fab"
+path="res://.godot/imported/enterwoodcastle.dialogue-a922031311340b4ed91d50c6b660cf25.tres"
+
+[deps]
+
+source_file="res://dialogue/enterwoodcastle.dialogue"
+dest_files=["res://.godot/imported/enterwoodcastle.dialogue-a922031311340b4ed91d50c6b660cf25.tres"]
+
+[params]
+
+defaults=true

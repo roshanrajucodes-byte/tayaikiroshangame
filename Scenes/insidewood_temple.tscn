@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bu0x7pube24on"]
+
+[ext_resource type="Texture2D" uid="uid://baxh17xplcgap" path="res://aseprite/insidetreecastle.png" id="1_jp2xe"]
+[ext_resource type="Texture2D" uid="uid://y14e4qxqto21" path="res://addons/New Piskel (2)/taya (7).png" id="2_g2jl7"]
+
+[node name="InsidewoodTemple" type="Node2D" unique_id=2072030607]
+
+[node name="Insidetreecastle" type="Sprite2D" parent="." unique_id=1332058334]
+position = Vector2(577.5, 322.49997)
+scale = Vector2(11.509999, 12.9)
+texture = ExtResource("1_jp2xe")
+
+[node name="Taya(7)" type="Sprite2D" parent="." unique_id=925196009]
+position = Vector2(652.00006, 567.99994)
+scale = Vector2(3.59375, 3.5937505)
+texture = ExtResource("2_g2jl7")

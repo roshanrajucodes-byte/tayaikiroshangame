@@ -1,0 +1,8 @@
+~ start
+Game: Would you like to enter the wood castle
+- yes
+	
+	$>  LevelTransition.change_scene_to("res://Scenes/insidewood_temple.tscn")
+- no
+
+=> END
