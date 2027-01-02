@@ -15,7 +15,6 @@ func _on_body_entered(body: Node2D) -> void:
 		if dialogue_resource == null:
 			push_error("Dialogue Resource is NOT assigned!")
 			return
-#AHHHHHHHHh
 		DialogueManager.show_dialogue_balloon(dialogue_resource, dialogue_start)
 
 		if arrow:
